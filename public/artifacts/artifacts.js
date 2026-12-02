@@ -3,34 +3,32 @@
   'use strict';
 
   var WHATSAPP_NUMBER = '918919915758';
-  var MESSAGE =
-    'Namaste. I would like to know about the artifacts and décor pieces at Bharatvarsh.';
+  var MESSAGE = 'Namaste. I would like to know about the artifacts at Bharatvarsh.';
+
+  function wa(text) {
+    return 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(text);
+  }
 
   document.querySelectorAll('.js-wa').forEach(function (a) {
-    a.href =
-      'https://wa.me/' +
-      WHATSAPP_NUMBER +
-      '?text=' +
-      encodeURIComponent(a.getAttribute('data-msg') || MESSAGE);
+    a.href = wa(a.getAttribute('data-msg') || MESSAGE);
   });
 
-  // Each plate's WhatsApp enquiry names the piece
-  document.querySelectorAll('.plate').forEach(function (plate) {
+  // Tapping a piece opens WhatsApp with that piece named
+  document.querySelectorAll('.plates .plate').forEach(function (plate) {
     var name = plate.querySelector('.tb__name');
     var no = plate.querySelector('.tb__no');
     if (!name) return;
-    plate.style.cursor = 'pointer';
     plate.setAttribute('tabindex', '0');
     plate.setAttribute('role', 'link');
-    plate.setAttribute('aria-label', 'Enquire about ' + name.textContent + ' on WhatsApp');
+    plate.setAttribute('aria-label', 'Ask about ' + name.textContent + ' on WhatsApp');
     function go() {
-      var text =
-        'Namaste. I am interested in the ' +
-        name.textContent +
-        (no ? ' (' + no.textContent + ')' : '') +
-        ' from your Artifacts page.';
       window.open(
-        'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(text),
+        wa(
+          'Namaste. I am interested in the ' +
+            name.textContent +
+            (no ? ' (' + no.textContent + ')' : '') +
+            ' from your Artifacts page.'
+        ),
         '_blank',
         'noopener'
       );
@@ -52,7 +50,7 @@
           }
         });
       },
-      { threshold: 0.12 }
+      { threshold: 0.1 }
     );
     reveals.forEach(function (el) {
       io.observe(el);

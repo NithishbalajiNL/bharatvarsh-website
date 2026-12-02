@@ -3,23 +3,45 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Bharatvarsh Artifacts | Bespoke Crafts, Artifacts &amp; Vintage Décor</title>
+    <title>Bharatvarsh Artifacts | Bespoke Crafts &amp; Vintage Décor, Hyderabad</title>
     <meta
       name="description"
-      content="Ready-made artifacts, vintage pieces and handcrafted décor, curated by an architect. Bharatvarsh, Jubilee Hills, Hyderabad. Shipping worldwide."
+      content="Handcrafted artifacts and vintage décor in bronze, brass, teak and stone, curated by an architect. Bharatvarsh, Jubilee Hills, Hyderabad. Shipping worldwide."
     />
+    <link rel="canonical" href="https://bharatvarshindia.vercel.app/artifacts/" />
     <meta name="theme-color" content="#1d1b18" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Bharatvarsh" />
+    <meta
+      property="og:title"
+      content="Bharatvarsh Artifacts | Bespoke Crafts &amp; Vintage Décor"
+    />
+    <meta
+      property="og:description"
+      content="Handcrafted artifacts and vintage décor, curated by an architect."
+    />
+    <meta property="og:url" content="https://bharatvarshindia.vercel.app/artifacts/" />
+    <meta property="og:image" content="https://bharatvarshindia.vercel.app/og-artifacts.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap"
       rel="stylesheet"
     />
+    <link
+      rel="preload"
+      as="image"
+      href="images/hero-buddha-1200.jpg"
+      imagesrcset="images/hero-buddha-720.jpg 720w, images/hero-buddha-1200.jpg 1200w"
+      imagesizes="(max-width: 860px) 90vw, 44vw"
+    />
     <link rel="stylesheet" href="artifacts.css" />
   </head>
   <body>
-    <!-- ============ Header ============ -->
-    <header class="hd" id="hd">
+    <header class="hd">
       <div class="frame hd__in">
         <a class="mark" href="#top" aria-label="Bharatvarsh Artifacts, top of page">
           <svg viewBox="0 0 40 46" aria-hidden="true">
@@ -35,9 +57,8 @@
         <nav aria-label="Main">
           <ul class="nav">
             <li><a href="#collection">Collection</a></li>
-            <li><a href="#curation">Curation</a></li>
             <li><a href="#studio">Studio</a></li>
-            <li><a href="/">Home Temples ↗</a></li>
+            <li><a class="nav__pill" href="/">Home Temples</a></li>
           </ul>
         </nav>
         <a class="btn btn--wa btn--sm js-wa" href="#" target="_blank" rel="noopener">
@@ -50,14 +71,13 @@
     </header>
 
     <main id="top">
-      <!-- ============ Hero: a drawing sheet ============ -->
+      <!-- Hero -->
       <section class="hero frame">
         <div class="hero__text">
-          <p class="anno">Sheet 01 · Bespoke crafts &amp; artifacts</p>
+          <p class="anno">Bespoke crafts &amp; artifacts</p>
           <h1 class="hero__title">Objects with<br /><em>a lineage.</em></h1>
           <p class="hero__lead">
-            Ready-made artifacts, vintage pieces and handcrafted décor, chosen by an architect for
-            proportion, material and the hand that made them.
+            Bronze, brass, teak and stone. Chosen by an architect, for homes that will keep them.
           </p>
           <div class="hero__cta">
             <a class="btn btn--wa js-wa" href="#" target="_blank" rel="noopener">
@@ -69,216 +89,208 @@
             <a class="btn btn--line" href="tel:+918919915758">Call +91 89199 15758</a>
           </div>
         </div>
-
         <figure class="plate plate--hero">
-          <span class="dim dim--top" aria-hidden="true"><span>1440</span></span>
-          <span class="dim dim--side" aria-hidden="true"><span>1800</span></span>
+          <span class="dim dim--top" aria-hidden="true"><span>480</span></span>
+          <span class="dim dim--side" aria-hidden="true"><span>600</span></span>
           <img
-            src="img/hanuman-sunburst.jpg"
-            alt="Carved teak Hanuman with a sunburst halo, beside a turned-wood floor lamp"
+            src="images/hero-buddha-1200.jpg"
+            srcset="images/hero-buddha-720.jpg 720w, images/hero-buddha-1200.jpg 1200w"
+            sizes="(max-width: 860px) 90vw, 44vw"
+            width="1200"
+            height="1500"
+            alt="Resting Buddha sculpture in dark and grey stone"
+            fetchpriority="high"
           />
           <figcaption class="titleblock">
-            <span class="tb__no">PL. 01</span>
-            <span class="tb__name">Hanuman with sunburst</span>
-            <span class="tb__mat">Carved teak</span>
+            <span class="tb__no">PL. 01</span><span class="tb__name">Resting Buddha</span
+            ><span class="tb__mat">Stone</span>
           </figcaption>
         </figure>
       </section>
 
-      <!-- ============ Statement ============ -->
-      <section class="statement frame">
-        <span class="statement__rule" aria-hidden="true"></span>
-        <p>
-          Every object is chosen the way an architect chooses a material: for how it holds light,
-          how it ages, and how it sits in a room.
-        </p>
-      </section>
-
-      <!-- ============ Collection ============ -->
+      <!-- Collection -->
       <section class="sec frame" id="collection">
         <header class="sec__head">
-          <p class="anno">Sheet 02 · Collection</p>
-          <h2 class="title">The collection.</h2>
+          <p class="anno">The collection</p>
+          <h2 class="title">Ready to place.</h2>
         </header>
-
         <div class="plates">
-          <figure class="plate plate--tall reveal">
+          <figure class="plate reveal">
             <img
-              src="img/peacock-vahana.jpg"
-              alt="Carved vagai-wood peacock vahana carrying a Ganesha"
+              src="images/shiva-parvati-600.jpg"
+              srcset="images/shiva-parvati-600.jpg 600w, images/shiva-parvati-1200.jpg 1200w"
+              sizes="(max-width: 600px) 46vw, (max-width: 1024px) 45vw, 24vw"
+              width="600"
+              height="750"
+              alt="Seated Shiva and Parvati bronze with Skanda"
               loading="lazy"
+              decoding="async"
             />
             <figcaption class="titleblock">
-              <span class="tb__no">PL. 02</span><span class="tb__name">Peacock vahana</span
-              ><span class="tb__mat">Vagai wood</span>
+              <span class="tb__no">PL. 02</span><span class="tb__name">Shiva Parvati</span
+              ><span class="tb__mat">Bronze</span>
             </figcaption>
           </figure>
           <figure class="plate reveal">
             <img
-              src="img/krishna-darbar.jpg"
-              alt="Krishna Darbar Tanjore painting in a dark wood frame"
+              src="images/brass-uruli-swing-600.jpg"
+              srcset="
+                images/brass-uruli-swing-600.jpg   600w,
+                images/brass-uruli-swing-1200.jpg 1200w
+              "
+              sizes="(max-width: 600px) 46vw, (max-width: 1024px) 45vw, 24vw"
+              width="600"
+              height="750"
+              alt="Brass swing with Ganesha above a lotus uruli"
               loading="lazy"
+              decoding="async"
             />
             <figcaption class="titleblock">
-              <span class="tb__no">PL. 03</span><span class="tb__name">Krishna Darbar</span
-              ><span class="tb__mat">Tanjore · gold leaf</span>
+              <span class="tb__no">PL. 03</span><span class="tb__name">Ganesha oonjal</span
+              ><span class="tb__mat">Brass</span>
             </figcaption>
           </figure>
           <figure class="plate reveal">
-            <img src="img/yali.jpg" alt="Carved wooden Yali bracket" loading="lazy" />
+            <img
+              src="images/inlay-ganesha-600.jpg"
+              srcset="images/inlay-ganesha-600.jpg 600w, images/inlay-ganesha-1200.jpg 1200w"
+              sizes="(max-width: 600px) 46vw, (max-width: 1024px) 45vw, 24vw"
+              width="600"
+              height="750"
+              alt="Framed wood-inlay panel of Ganesha"
+              loading="lazy"
+              decoding="async"
+            />
             <figcaption class="titleblock">
-              <span class="tb__no">PL. 04</span><span class="tb__name">Yali bracket</span
+              <span class="tb__no">PL. 04</span><span class="tb__name">Ganesha panel</span
+              ><span class="tb__mat">Wood inlay</span>
+            </figcaption>
+          </figure>
+          <figure class="plate reveal">
+            <img
+              src="images/brass-horse-600.jpg"
+              srcset="images/brass-horse-600.jpg 600w, images/brass-horse-1200.jpg 1200w"
+              sizes="(max-width: 600px) 46vw, (max-width: 1024px) 45vw, 24vw"
+              width="600"
+              height="750"
+              alt="Brass horse on a weathered blue wooden plinth"
+              loading="lazy"
+              decoding="async"
+            />
+            <figcaption class="titleblock">
+              <span class="tb__no">PL. 05</span><span class="tb__name">Horse on plinth</span
+              ><span class="tb__mat">Brass, wood</span>
+            </figcaption>
+          </figure>
+          <figure class="plate reveal">
+            <img
+              src="images/reclining-ganesha-600.jpg"
+              srcset="
+                images/reclining-ganesha-600.jpg   600w,
+                images/reclining-ganesha-1200.jpg 1200w
+              "
+              sizes="(max-width: 600px) 46vw, (max-width: 1024px) 45vw, 24vw"
+              width="600"
+              height="750"
+              alt="Carved wooden reclining Ganesha"
+              loading="lazy"
+              decoding="async"
+            />
+            <figcaption class="titleblock">
+              <span class="tb__no">PL. 06</span><span class="tb__name">Reclining Ganesha</span
               ><span class="tb__mat">Carved wood</span>
             </figcaption>
           </figure>
-          <figure class="plate plate--wide reveal">
-            <img src="img/cane-lamps.jpg" alt="Handwoven cane pendant lamps, lit" loading="lazy" />
+          <figure class="plate reveal">
+            <img
+              src="images/yali-bracket-600.jpg"
+              srcset="images/yali-bracket-600.jpg 600w, images/yali-bracket-1200.jpg 1200w"
+              sizes="(max-width: 600px) 46vw, (max-width: 1024px) 45vw, 24vw"
+              width="600"
+              height="750"
+              alt="Antique green carved Yali bracket with hook"
+              loading="lazy"
+              decoding="async"
+            />
             <figcaption class="titleblock">
-              <span class="tb__no">PL. 05</span><span class="tb__name">Pendant lamps</span
-              ><span class="tb__mat">Handwoven cane</span>
+              <span class="tb__no">PL. 07</span><span class="tb__name">Yali bracket</span
+              ><span class="tb__mat">Painted wood</span>
             </figcaption>
           </figure>
           <figure class="plate reveal">
             <img
-              src="img/wooden-horses.jpg"
-              alt="Upcycled carved wooden horses in natural and patina finishes"
+              src="images/carved-side-table-600.jpg"
+              srcset="
+                images/carved-side-table-600.jpg   600w,
+                images/carved-side-table-1200.jpg 1200w
+              "
+              sizes="(max-width: 600px) 46vw, (max-width: 1024px) 45vw, 24vw"
+              width="600"
+              height="750"
+              alt="Dark carved teak side table with fretwork"
               loading="lazy"
+              decoding="async"
             />
             <figcaption class="titleblock">
-              <span class="tb__no">PL. 06</span><span class="tb__name">Horses</span
-              ><span class="tb__mat">Upcycled wood</span>
-            </figcaption>
-          </figure>
-          <figure class="plate plate--tall reveal">
-            <img
-              src="img/brass-vase.jpg"
-              alt="Ribbed antique-brass vase with tuberose"
-              loading="lazy"
-            />
-            <figcaption class="titleblock">
-              <span class="tb__no">PL. 07</span><span class="tb__name">Ribbed vase</span
-              ><span class="tb__mat">Antique brass</span>
+              <span class="tb__no">PL. 08</span><span class="tb__name">Side table</span
+              ><span class="tb__mat">Carved teak</span>
             </figcaption>
           </figure>
           <figure class="plate reveal">
             <img
-              src="img/eclectic-vase.jpg"
-              alt="Hammered black vase with a gold neck"
+              src="images/marble-pot-600.jpg"
+              srcset="images/marble-pot-600.jpg 600w, images/marble-pot-1200.jpg 1200w"
+              sizes="(max-width: 600px) 46vw, (max-width: 1024px) 45vw, 24vw"
+              width="600"
+              height="750"
+              alt="Marble pot with gold and gemstone necklace inlay"
               loading="lazy"
+              decoding="async"
             />
             <figcaption class="titleblock">
-              <span class="tb__no">PL. 08</span><span class="tb__name">Eclectic vase</span
-              ><span class="tb__mat">Hammered metal</span>
-            </figcaption>
-          </figure>
-          <figure class="plate reveal">
-            <img
-              src="img/orbit-sculptures.jpg"
-              alt="Pair of iron orbit sculptures with brass spheres on wood bases"
-              loading="lazy"
-            />
-            <figcaption class="titleblock">
-              <span class="tb__no">PL. 09</span><span class="tb__name">Orbit pair</span
-              ><span class="tb__mat">Iron, brass, wood</span>
-            </figcaption>
-          </figure>
-          <figure class="plate reveal">
-            <img
-              src="img/marble-side-table.jpg"
-              alt="Side table with a wood top, brass stem and marble base"
-              loading="lazy"
-            />
-            <figcaption class="titleblock">
-              <span class="tb__no">PL. 10</span><span class="tb__name">Side table</span
-              ><span class="tb__mat">Wood, brass, marble</span>
-            </figcaption>
-          </figure>
-          <figure class="plate plate--wide reveal">
-            <img
-              src="img/mughal-bagh.jpg"
-              alt="Mughal Bagh dinner set in green and gold"
-              loading="lazy"
-            />
-            <figcaption class="titleblock">
-              <span class="tb__no">PL. 11</span><span class="tb__name">Mughal Bagh</span
-              ><span class="tb__mat">Dinner set</span>
+              <span class="tb__no">PL. 09</span><span class="tb__name">Jewelled pot</span
+              ><span class="tb__mat">Marble, stone inlay</span>
             </figcaption>
           </figure>
         </div>
-
         <p class="note">
-          New pieces arrive every month. Ask us on WhatsApp for what's in the studio today.
+          New pieces arrive every month. Tap any piece to ask about it on WhatsApp.
         </p>
       </section>
 
-      <!-- ============ Curation: three principles ============ -->
-      <section class="sec sec--ink" id="curation">
-        <div class="frame">
-          <header class="sec__head">
-            <p class="anno anno--light">Sheet 03 · How we curate</p>
-            <h2 class="title title--light">Chosen like architecture.</h2>
-          </header>
-          <ol class="principles">
-            <li class="reveal">
-              <svg viewBox="0 0 120 80" aria-hidden="true">
-                <rect x="10" y="10" width="100" height="62" />
-                <path d="M10 48h100M48 10v62" />
-                <path d="M10 76h100M10 73v6M110 73v6" class="thin" />
-              </svg>
-              <span class="principles__no">01</span>
-              <h3>Proportion</h3>
-              <p>Pieces that hold a wall, a console or a corner, without crowding it.</p>
-            </li>
-            <li class="reveal">
-              <svg viewBox="0 0 120 80" aria-hidden="true">
-                <path d="M14 70 60 12l46 58z" />
-                <path d="M30 70 60 30l30 40M46 70l14-20 14 20" class="thin" />
-              </svg>
-              <span class="principles__no">02</span>
-              <h3>Material</h3>
-              <p>Teak, brass, stone, cane and gold leaf: materials that age well.</p>
-            </li>
-            <li class="reveal">
-              <svg viewBox="0 0 120 80" aria-hidden="true">
-                <circle cx="60" cy="40" r="28" />
-                <circle cx="60" cy="40" r="14" class="thin" />
-                <path d="M60 4v72M24 40h72" class="thin" />
-              </svg>
-              <span class="principles__no">03</span>
-              <h3>Provenance</h3>
-              <p>Made by hand, by artisans whose craft runs back generations.</p>
-            </li>
-          </ol>
-        </div>
-      </section>
-
-      <!-- ============ Studio ============ -->
+      <!-- Studio band -->
       <section class="studio" id="studio">
         <img
           class="studio__img"
-          src="img/hyderabad-heritage.jpg"
-          alt="Charminar facade, Hyderabad"
+          src="images/swing-room-1600.jpg"
+          srcset="images/swing-room-960.jpg 960w, images/swing-room-1600.jpg 1600w"
+          sizes="100vw"
+          width="1600"
+          height="900"
+          alt="Teak oonjal swing in a brick-walled room"
           loading="lazy"
+          decoding="async"
         />
         <div class="studio__shade"></div>
         <div class="frame studio__in">
-          <p class="anno anno--light">Sheet 04 · The studio</p>
-          <h2 class="title title--light">Visit us in Jubilee Hills.</h2>
-          <p class="studio__lead">
-            See the collection in person, or let us style a room for you, from a single console to a
-            whole home.
-          </p>
+          <p class="anno anno--light">The studio</p>
+          <h2 class="title title--light">Chosen like architecture.</h2>
+          <ul class="principles">
+            <li><strong>Proportion</strong>Pieces that hold a room without crowding it.</li>
+            <li><strong>Material</strong>Bronze, brass, teak and stone that age well.</li>
+            <li><strong>Provenance</strong>Made by hand, by generations of artisans.</li>
+          </ul>
           <address class="studio__addr">
-            385, Road No. 22, Jubilee Hills, Hyderabad<br />
-            Mon–Sat 11–8 · Sun 12–7 · Shipping worldwide
+            385, Road No. 22, Jubilee Hills, Hyderabad · Mon–Sat 11–8 · Sun 12–7 · Shipping
+            worldwide
           </address>
         </div>
       </section>
 
-      <!-- ============ Enquire ============ -->
+      <!-- Enquire -->
       <section class="sec frame enquire" id="enquire">
         <header class="sec__head">
-          <p class="anno">Sheet 05 · Enquire</p>
+          <p class="anno">Enquire</p>
           <h2 class="title">Ask about a piece.</h2>
         </header>
         <div class="reach">
@@ -312,16 +324,19 @@
         </div>
       </section>
 
-      <!-- ============ Cross-link to temples ============ -->
       <a class="crosslink" href="/">
-        <span class="anno anno--light">Also from Bharatvarsh</span>
-        <span class="crosslink__title">Bespoke home temples <span aria-hidden="true">→</span></span>
+        <span class="frame crosslink__in">
+          <span class="anno anno--light">Also from Bharatvarsh</span>
+          <span class="crosslink__title"
+            >Bespoke home temples <span aria-hidden="true">→</span></span
+          >
+        </span>
       </a>
     </main>
 
     <footer class="ft">
       <div class="frame ft__in">
-        <span>Bharatvarsh · Bespoke crafts &amp; artifacts</span>
+        <span>© Bharatvarsh · Bespoke crafts &amp; artifacts</span>
         <span>Jubilee Hills, Hyderabad</span>
       </div>
     </footer>
