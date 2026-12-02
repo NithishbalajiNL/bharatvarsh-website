@@ -1890,3 +1890,48 @@ body.menu-open .header {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* =========================================================
+   PRODUCTION FIXES
+   ========================================================= */
+img[width][height] {
+  height: auto;
+}
+/* Artifacts link: outlined pill, readable on the photo and on the solid header */
+.nav .nav__alt {
+  color: inherit;
+  opacity: 1;
+  padding: 8px 14px;
+  border: 1px solid currentColor;
+  background: none;
+}
+.nav .nav__alt:hover {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--teak-deep);
+}
+/* Darshan: one even grid, every image the same 4:3 size */
+.works {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: auto;
+  gap: 20px;
+}
+.work img {
+  aspect-ratio: 4 / 3;
+  height: auto;
+}
+.work--tall,
+.work--wide,
+.work:last-child {
+  grid-row: auto;
+  grid-column: auto;
+}
+.artifacts-hook__img img {
+  aspect-ratio: 4 / 5;
+}
+@media (max-width: 860px) {
+  .works {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+}
