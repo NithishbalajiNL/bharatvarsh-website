@@ -1803,3 +1803,90 @@ body.menu-open .header {
     );
   }
 }
+
+/* =========================================================
+   ARTIFACTS HOOK + TESTIMONIALS
+   ========================================================= */
+.nav__alt {
+  color: var(--gold);
+}
+.artifacts-hook {
+  display: block;
+  text-decoration: none;
+  color: var(--lime);
+  background: #1d1b18;
+  background-image:
+    linear-gradient(rgba(243, 239, 231, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(243, 239, 231, 0.05) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+.artifacts-hook__in {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr);
+  gap: clamp(40px, 7vw, 104px);
+  align-items: center;
+  padding: clamp(72px, 9vw, 120px) 0;
+}
+.artifacts-hook__img {
+  border: 1px solid rgba(243, 239, 231, 0.6);
+  padding: 10px;
+}
+.artifacts-hook__img img {
+  width: 100%;
+  aspect-ratio: 4 / 4.4;
+  object-fit: cover;
+  transition: transform 1.2s var(--ease);
+}
+.artifacts-hook:hover .artifacts-hook__img img {
+  transform: scale(1.03);
+}
+.artifacts-hook__title {
+  font: 500 clamp(40px, 5vw, 68px) / 1.05 var(--serif);
+  margin: 0;
+}
+.artifacts-hook__cta {
+  display: inline-block;
+  margin-top: 32px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--gold);
+  font: 600 13px var(--sans);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold-soft);
+}
+.quotes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px;
+}
+.quote {
+  margin: 0;
+  padding: 36px 32px;
+  background: #fff;
+  border-top: 2px solid var(--gold);
+}
+.quote blockquote {
+  margin: 0;
+  font: 500 24px/1.4 var(--serif);
+}
+.quote figcaption {
+  margin-top: 24px;
+  font: 500 14px var(--sans);
+  letter-spacing: 0.06em;
+  color: var(--muted);
+}
+.quote figcaption strong {
+  display: block;
+  color: var(--ink);
+  font-weight: 600;
+}
+@media (max-width: 1024px) {
+  .quotes {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 760px) {
+  .artifacts-hook__in {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
