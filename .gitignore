@@ -1,0 +1,6 @@
+node_modules/
+data/*.csv
+.env
+setup-log.txt
+.vercel
+push-log.txt
