@@ -78,6 +78,31 @@
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
+  // ---- Testimonials ----
+  // Add REAL client words here. The section stays hidden while this list is empty.
+  // Example:
+  //   { quote: 'Their words...', name: 'Client name', place: 'Jubilee Hills, Hyderabad' },
+  var TESTIMONIALS = [];
+
+  var quotesBox = document.getElementById('quotes');
+  if (quotesBox && TESTIMONIALS.length) {
+    TESTIMONIALS.forEach(function (t) {
+      var fig = document.createElement('figure');
+      fig.className = 'quote reveal';
+      var bq = document.createElement('blockquote');
+      bq.textContent = '\u201C' + t.quote + '\u201D';
+      var cap = document.createElement('figcaption');
+      var nm = document.createElement('strong');
+      nm.textContent = t.name;
+      cap.appendChild(nm);
+      cap.appendChild(document.createTextNode(t.place || ''));
+      fig.appendChild(bq);
+      fig.appendChild(cap);
+      quotesBox.appendChild(fig);
+    });
+    document.getElementById('testimonials').hidden = false;
+  }
+
   // ---- Reveal on scroll ----
   var reveals = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window) {
