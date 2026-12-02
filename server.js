@@ -140,7 +140,7 @@ app.post('/api/consultations', (req, res) => {
 app.get('/api/health', (_req, res) => res.json({ ok: true }));
 
 // Anything else -> home page
-app.use((_req, res) => res.status(404).sendFile(path.join(__dirname, 'public', 'index.html')));
+app.use((_req, res) => res.status(404).sendFile(path.join(__dirname, 'public', '404.html')));
 
 app.listen(PORT, () => {
   console.log(
