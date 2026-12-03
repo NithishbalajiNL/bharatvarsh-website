@@ -4,3 +4,5 @@ data/*.csv
 setup-log.txt
 .vercel
 push-log.txt
+_review/
+_to_delete/

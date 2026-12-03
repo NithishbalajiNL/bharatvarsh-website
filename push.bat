@@ -27,7 +27,8 @@ git -c safe.directory=* commit -m "Update website" >> "%LOG%" 2>&1
 
 echo [5/5] Sending to GitHub - if a GitHub window opens, sign in...
 echo [5/5] push >> "%LOG%"
-git -c safe.directory=* push -u origin main >> "%LOG%" 2>&1
+rem Your laptop folder is the master copy, so it replaces what is on GitHub
+git -c safe.directory=* push -u --force origin main >> "%LOG%" 2>&1
 if errorlevel 1 (
   echo PUSH FAILED >> "%LOG%"
   echo.
@@ -36,6 +37,6 @@ if errorlevel 1 (
 ) else (
   echo PUSH OK >> "%LOG%"
   echo.
-  echo Done. Your site is on GitHub.
+  echo Done. Vercel will publish it at https://bharatvarshindia.vercel.app in about a minute.
 )
 pause
