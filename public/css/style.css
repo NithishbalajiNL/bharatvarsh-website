@@ -2919,6 +2919,29 @@ blockquote {
     rgba(18, 11, 6, 0.6)
   );
 }
+.studio-a--light {
+  border-top: 1px solid var(--line);
+  background-color: var(--sandal-50);
+  color: var(--text);
+}
+.studio-a--light::before {
+  display: none;
+}
+.studio-a--light .principles li {
+  border-top-color: var(--line);
+}
+.studio-a--light .principles strong {
+  color: var(--brass-600);
+}
+.studio-a--light .principles span {
+  color: var(--muted);
+}
+.studio--light {
+  color: var(--muted);
+}
+.studio--light strong {
+  color: var(--ink);
+}
 .principles {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -2972,6 +2995,20 @@ blockquote {
   inset: 0;
   z-index: -1;
   background: linear-gradient(90deg, rgba(18, 11, 6, 0.85), rgba(18, 11, 6, 0.25) 70%);
+}
+.crosslink--plain {
+  min-height: 0;
+  background-color: var(--teak-900);
+  border-top: 1px solid var(--line-light);
+}
+.crosslink--plain::before {
+  display: none;
+}
+.crosslink--plain .crosslink__in {
+  padding-block: clamp(64px, 8vw, 104px);
+}
+.crosslink--plain:hover .crosslink__title em {
+  color: var(--brass-200);
 }
 .crosslink__in {
   display: grid;
