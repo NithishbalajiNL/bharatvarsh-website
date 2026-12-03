@@ -286,6 +286,35 @@
     });
   }
 
+  // ---- Artifacts collection: filter by kind ------------------------------------
+  var filterBtns = $$('[data-filter]');
+  if (filterBtns.length) {
+    var pieces = $$('.piece');
+    filterBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var kind = btn.getAttribute('data-filter');
+        filterBtns.forEach(function (b) {
+          var on = b === btn;
+          b.classList.toggle('is-active', on);
+          b.setAttribute('aria-pressed', String(on));
+        });
+        var shown = 0;
+        pieces.forEach(function (piece) {
+          var show = kind === 'all' || piece.getAttribute('data-cat') === kind;
+          piece.hidden = !show;
+          piece.classList.remove('is-shown');
+          if (show) {
+            piece.classList.add('is-in');
+            piece.style.setProperty('--i', String(shown % 4));
+            void piece.offsetWidth; // restart the entrance animation
+            piece.classList.add('is-shown');
+            shown += 1;
+          }
+        });
+      });
+    });
+  }
+
   // ---- Craft: choose a material to see it closer ----------------------------
   var stage = document.querySelector('[data-stage]');
   if (stage) {
