@@ -3720,14 +3720,19 @@ blockquote {
 .reveal-on .drawing[data-reveal] {
   transform: none;
 }
+.reveal-on .drawing--plan[data-reveal] {
+  transform: translateY(-50%);
+}
 .drawing--plan {
-  top: 60px;
-  right: -80px;
-  width: min(700px, 50vw);
-  --ink: 0.16;
+  top: 50%;
+  right: 4vw;
+  width: min(560px, 34vw);
+  transform: translateY(-50%);
+  --ink: 0.75;
 }
 .drawing--plan svg {
   stroke: var(--brass-300);
+  stroke-width: 1.5;
 }
 .drawing--plan text {
   fill: var(--brass-300);
