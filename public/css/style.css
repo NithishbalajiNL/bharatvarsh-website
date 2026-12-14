@@ -3963,7 +3963,7 @@ blockquote {
   transition: opacity 1.2s var(--ease) 2.4s;
 }
 .reveal-on .sheet2.is-in .sheet2__lines {
-  opacity: 0.18;
+  opacity: 0;
 }
 @media (max-width: 1080px) {
   .carve__tracks {
@@ -4361,4 +4361,8 @@ blockquote {
   .dv-pin.is-pinned .dv {
     grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
   }
+}
+
+html:not(.reveal-on) .sheet2__lines {
+  display: none;
 }
