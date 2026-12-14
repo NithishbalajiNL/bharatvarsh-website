@@ -3390,3 +3390,975 @@ blockquote {
 ::view-transition-new(root) {
   animation-duration: 0.45s;
 }
+
+/* ---------- Opening build: the mandapam from plan to place (js/build.js) ----------
+   Lives inside .hero__media, so the hero scrim and copy sit over it. */
+.build {
+  display: none;
+}
+.build-on .build {
+  position: absolute;
+  inset: 0;
+  display: block;
+  overflow: hidden;
+  pointer-events: none;
+  background: radial-gradient(ellipse 75% 70% at 64% 55%, #4a2e1b 0%, #2b1a10 55%, #170e08 100%);
+  --draw: 0;
+  --line: 1;
+  --m1: 0;
+  --m2: 0;
+  --m3: 0;
+}
+.build__stage {
+  position: absolute;
+  inset: 0;
+  perspective: 2200px;
+  perspective-origin: 68% 45%;
+}
+.build__world,
+.g3 {
+  position: absolute;
+  transform-style: preserve-3d;
+}
+.build__world {
+  left: 66%;
+  top: 56%;
+  width: 0;
+  height: 0;
+}
+.g3 {
+  left: 0;
+  top: 0;
+  width: 0;
+  height: 0;
+  opacity: 0;
+}
+.build__pillar .g3,
+.m2 .g3,
+.m3 .g3,
+.build__world > .g3 > .g3 {
+  opacity: 1;
+}
+.f {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform-origin: 0 0;
+  border: 1px solid rgba(230, 201, 142, var(--line));
+  background: rgba(230, 201, 142, calc(0.07 * var(--line)));
+}
+.f::after {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  background: var(--tex) center / var(--bs) repeat;
+  opacity: var(--m, 0);
+}
+.f--roof::after {
+  transform: scaleY(-1);
+}
+.f--cut {
+  border: 0;
+  background: none;
+}
+.f--cut::after {
+  background-repeat: no-repeat;
+}
+.m1 .f {
+  --m: var(--m1);
+}
+.m2 .f {
+  --m: var(--m2);
+}
+.m3 .f {
+  --m: var(--m3);
+}
+.build__plan {
+  position: absolute;
+  left: -300px;
+  top: -230px;
+  width: 600px;
+  height: 460px;
+}
+.build__plan svg {
+  display: block;
+  overflow: visible;
+}
+.build__plan .p-line {
+  fill: none;
+  stroke: #e6c98e;
+  stroke-width: 1.6;
+  stroke-dasharray: 1600;
+  stroke-dashoffset: calc(1600 * (1 - var(--draw)));
+}
+.build__plan .p-thin {
+  stroke-width: 0.8;
+  stroke-dasharray: 6 5;
+  stroke-dashoffset: 0;
+  opacity: var(--draw);
+}
+.build__plan text {
+  fill: #d9b56f;
+  font: 500 11px/1 var(--sans);
+  letter-spacing: 0.14em;
+  opacity: var(--draw);
+}
+.build__lamp {
+  width: 240px;
+  height: 120px;
+  margin: -60px 0 0 0;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(255, 196, 110, 0.75), rgba(255, 160, 70, 0));
+  opacity: 0;
+}
+@media (max-width: 760px) {
+  .build__stage {
+    perspective-origin: 50% 30%;
+  }
+}
+
+/* ---------- Home Temples rail (js/rail.js) ---------- */
+.rail {
+  overflow: hidden;
+}
+.rail.is-live .offer__grid {
+  display: flex;
+  gap: clamp(14px, 1.8vw, 26px);
+  margin: 0;
+  padding: 0;
+  overflow: visible;
+  scroll-snap-type: none;
+  transition: transform 0.9s var(--ease);
+  will-change: transform;
+}
+.rail.is-live .offer__grid .card {
+  flex: 0 0 calc((100% - 3 * clamp(14px, 1.8vw, 26px)) / 3.6);
+}
+.rail__bar {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 26px;
+  color: var(--muted);
+  font: 600 11.5px/1 var(--sans);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+.rail__count {
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.rail__line {
+  position: relative;
+  flex: 1;
+  height: 1px;
+  background: rgba(31, 20, 13, 0.18);
+}
+.rail__line i {
+  position: absolute;
+  inset: 0;
+  background: var(--brass-600);
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+}
+.rail__btn {
+  padding: 10px 14px;
+  border: 1px solid rgba(31, 20, 13, 0.3);
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  letter-spacing: inherit;
+  cursor: pointer;
+}
+.rail__btn:hover {
+  border-color: var(--ink);
+}
+@media (max-width: 1080px) {
+  .rail.is-live .offer__grid .card {
+    flex-basis: min(300px, 70vw);
+  }
+}
+
+/* ---------- For architects (trade) ---------- */
+.trade {
+  padding-block: var(--section);
+  background-color: var(--teak-900);
+  color: var(--sandal-50);
+}
+.trade__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: clamp(40px, 7vw, 120px);
+  align-items: start;
+}
+.trade__lead {
+  position: sticky;
+  top: calc(var(--header-h) + 40px);
+  display: grid;
+  gap: 26px;
+}
+.trade__cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.trade__kit {
+  display: grid;
+  margin: 8px 0 0;
+  border-top: 1px solid rgba(230, 201, 142, 0.25);
+}
+.trade__kit div {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 14px;
+  padding: 14px 0;
+  border-bottom: 1px solid rgba(230, 201, 142, 0.25);
+  font-size: 15px;
+}
+.trade__kit dt {
+  color: var(--brass-300);
+  font: 600 11px/1.6 var(--sans);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+.trade__kit dd {
+  margin: 0;
+  color: rgba(251, 247, 240, 0.8);
+}
+.trade__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid rgba(230, 201, 142, 0.25);
+}
+.trade__list li {
+  display: grid;
+  grid-template-columns: 54px 1fr;
+  gap: 8px 18px;
+  padding: 30px 0;
+  border-bottom: 1px solid rgba(230, 201, 142, 0.25);
+}
+.trade__num {
+  grid-row: span 2;
+  padding-top: 6px;
+  font: 500 22px/1 var(--tamil);
+  color: var(--brass-300);
+}
+.trade__list h3 {
+  font-size: clamp(1.6rem, 2.4vw, 2.2rem);
+  font-weight: 500;
+  color: var(--sandal-50);
+}
+.trade__list p {
+  max-width: 52ch;
+  color: rgba(251, 247, 240, 0.74);
+}
+@media (max-width: 1080px) {
+  .trade__grid {
+    grid-template-columns: 1fr;
+  }
+  .trade__lead {
+    position: static;
+  }
+}
+.hero__inner {
+  max-width: 880px;
+}
+.hero__title {
+  font-size: clamp(2.9rem, 6.2vw, 5.6rem);
+}
+
+/* ---------- Drawings: plan and elevation sheets drawn into sections as they arrive ---------- */
+.has-drawing {
+  position: relative;
+  overflow: hidden;
+}
+.has-drawing > .wrap {
+  position: relative;
+  z-index: 1;
+}
+.drawing {
+  position: absolute;
+  z-index: 0;
+  margin: 0;
+  pointer-events: none;
+}
+.drawing svg {
+  opacity: var(--ink, 0.3);
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  fill: none;
+  stroke: var(--teak-700);
+  stroke-width: 1;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.drawing text {
+  fill: var(--brass-600);
+  stroke: none;
+  font: 600 10px/1 var(--sans);
+  letter-spacing: 0.2em;
+}
+.drawing .dim {
+  stroke: var(--brass-500);
+  stroke-width: 0.7;
+}
+.drawing .draw {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 0;
+}
+.reveal-on .drawing .draw {
+  stroke-dashoffset: 1;
+  transition: stroke-dashoffset 2.6s var(--ease-io);
+  transition-delay: calc(var(--k, 0) * 160ms + 0.2s);
+}
+.reveal-on .drawing.is-in .draw {
+  stroke-dashoffset: 0;
+}
+.reveal-on .drawing[data-reveal] {
+  transform: none;
+}
+.drawing--plan {
+  top: 60px;
+  right: -80px;
+  width: min(700px, 50vw);
+  --ink: 0.16;
+}
+.drawing--plan svg {
+  stroke: var(--brass-300);
+}
+.drawing--plan text {
+  fill: var(--brass-300);
+}
+.drawing--door {
+  top: 24px;
+  right: -90px;
+  width: min(280px, 22vw);
+  --ink: 0.22;
+}
+.drawing--pillar {
+  bottom: 40px;
+  left: 1.5vw;
+  width: min(170px, 14vw);
+  --ink: 0.4;
+}
+@media (max-width: 1080px) {
+  .drawing {
+    display: none;
+  }
+}
+
+/* ---------- Hero pin: the build is scrubbed by scrolling, or run with Play ---------- */
+.build-on .hero-pin {
+  height: 260vh;
+  height: 260svh;
+}
+.build-on .hero-pin > .hero {
+  position: sticky;
+  top: 0;
+}
+.build-on .hero__cue {
+  display: none;
+}
+.build-ctl {
+  display: none;
+}
+.build-on .build-ctl {
+  position: absolute;
+  left: 50%;
+  bottom: clamp(22px, 4vh, 40px);
+  z-index: 3;
+  display: flex;
+  gap: 10px;
+  transform: translateX(-50%);
+}
+.build-ctl__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 46px;
+  padding: 0 20px;
+  border: 1px solid rgba(230, 201, 142, 0.55);
+  background: rgba(18, 11, 6, 0.55);
+  color: var(--sandal-50);
+  font: 600 11.5px/1 var(--sans);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.build-ctl__btn--play {
+  border-color: var(--brass-400, #c9a058);
+  background: var(--brass-300);
+  color: var(--teak-900);
+}
+.build-ctl__btn svg {
+  width: 12px;
+  height: 12px;
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-width: 1.4;
+}
+.build-ctl__btn:not(.build-ctl__btn--play) svg {
+  fill: none;
+}
+.build-done .build-ctl {
+  opacity: 0.85;
+}
+@media (max-width: 760px) {
+  .build-on .build-ctl {
+    top: calc(var(--header-h) + 16px);
+    bottom: auto;
+    left: auto;
+    right: var(--gutter);
+    transform: none;
+  }
+  .build-ctl__btn {
+    min-height: 38px;
+    padding: 0 14px;
+  }
+}
+
+/* ---------- Wood & Stone: each piece drawn, then shown as made ---------- */
+.carve {
+  padding-block: var(--section);
+  background-color: var(--sandal-50);
+}
+.carve__tracks {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(32px, 5vw, 80px);
+}
+.carve__title {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  padding-bottom: 14px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+  font: 600 11.5px/1 var(--sans);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+.carve__title span {
+  font: 500 clamp(1.8rem, 2.6vw, 2.4rem) / 1 var(--serif);
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--ink);
+}
+.carve__list {
+  position: relative;
+  margin: 0;
+  padding: 0 0 0 64px;
+  list-style: none;
+}
+.carve__list::before {
+  content: '';
+  position: absolute;
+  left: 21px;
+  top: 34px;
+  bottom: 0;
+  width: 1px;
+  background: linear-gradient(var(--brass-500), rgba(184, 137, 58, 0.15));
+}
+.carve__step {
+  position: relative;
+  padding-top: 30px;
+}
+.carve__num {
+  position: absolute;
+  left: -64px;
+  top: 26px;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--brass-300);
+  box-shadow: 0 0 0 7px var(--sandal-50);
+  font: 500 15px/1 var(--tamil);
+  color: var(--teak-900);
+}
+.carve__step h3 {
+  margin-top: 6px;
+  font-size: clamp(1.5rem, 2vw, 1.9rem);
+  font-weight: 500;
+}
+.carve__step > p {
+  max-width: 46ch;
+  margin-top: 8px;
+  color: var(--muted);
+}
+.sheet2 {
+  position: relative;
+  max-width: 420px;
+  margin: 22px 0 0;
+  padding: 18px;
+  border: 1px solid var(--line);
+  background:
+    linear-gradient(rgba(184, 137, 58, 0.09) 1px, transparent 1px) 0 0 / 22px 22px,
+    linear-gradient(90deg, rgba(184, 137, 58, 0.09) 1px, transparent 1px) 0 0 / 22px 22px,
+    var(--sandal-50);
+}
+.sheet2__photo {
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+}
+.sheet2__photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.sheet2__lines {
+  position: absolute;
+  left: 18px;
+  top: 18px;
+  width: calc(100% - 36px);
+  aspect-ratio: 4 / 5;
+  height: auto;
+  fill: none;
+  stroke: var(--teak-700);
+  stroke-width: 1.3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.sheet2__lines .dim {
+  stroke: var(--brass-500);
+  stroke-width: 0.8;
+}
+.sheet2 figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px 16px;
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+/* the drawing draws itself, then the photograph of the finished piece comes through it */
+.sheet2 .draw {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 0;
+}
+.reveal-on .sheet2 .draw {
+  stroke-dashoffset: 1;
+  transition: stroke-dashoffset 1.8s var(--ease-io);
+  transition-delay: calc(var(--k, 0) * 110ms + 0.15s);
+}
+.reveal-on .sheet2.is-in .draw {
+  stroke-dashoffset: 0;
+}
+.reveal-on .sheet2 .sheet2__photo {
+  opacity: 0;
+  transition: opacity 1.4s var(--ease) 2.1s;
+}
+.reveal-on .sheet2.is-in .sheet2__photo {
+  opacity: 1;
+}
+.reveal-on .sheet2 .sheet2__lines {
+  transition: opacity 1.2s var(--ease) 2.4s;
+}
+.reveal-on .sheet2.is-in .sheet2__lines {
+  opacity: 0.18;
+}
+@media (max-width: 1080px) {
+  .carve__tracks {
+    grid-template-columns: 1fr;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal-on .sheet2 .sheet2__photo {
+    opacity: 1;
+  }
+}
+
+/* Craft on tablets: arch beside the text; on phones: text first, a modest arch after it */
+@media (max-width: 1080px) and (min-width: 761px) {
+  .craft__grid {
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1fr);
+    gap: 40px;
+  }
+}
+@media (max-width: 760px) {
+  .craft__stage {
+    order: 2;
+    max-width: 320px;
+  }
+}
+
+/* ---------- Wood & Stone: Teak / Granite tabs ---------- */
+.ws__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: clamp(32px, 4vw, 56px);
+}
+.ws__tabs {
+  display: inline-flex;
+  border: 1px solid var(--teak-700);
+}
+.ws__tabs button {
+  min-width: 120px;
+  min-height: 48px;
+  padding: 0 22px;
+  border: 0;
+  background: transparent;
+  color: var(--teak-700);
+  font: 600 12px/1 var(--sans);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.ws__tabs button[aria-selected='true'] {
+  background: var(--teak-900);
+  color: var(--brass-300);
+}
+.ws__panel {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 2.4vw, 32px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ws__panel[hidden] {
+  display: none;
+}
+.ws__panel .sheet2 {
+  max-width: none;
+  margin: 0;
+}
+.ws__panel h3 {
+  margin-top: 14px;
+  font-size: clamp(1.3rem, 1.7vw, 1.6rem);
+  font-weight: 500;
+}
+@media (max-width: 760px) {
+  .ws__panel {
+    display: flex;
+    gap: 14px;
+    margin-inline: calc(var(--gutter) * -1);
+    padding: 0 var(--gutter) 6px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+  }
+  .ws__panel > li {
+    flex: 0 0 78vw;
+    scroll-snap-align: start;
+  }
+  .ws__tabs {
+    width: 100%;
+  }
+  .ws__tabs button {
+    flex: 1;
+  }
+}
+
+/* ---------- Darshan: one project sheet at a time ---------- */
+.dv {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  gap: clamp(28px, 5vw, 80px);
+  align-items: start;
+}
+.dv__stage {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  max-height: 78vh;
+  overflow: hidden;
+  background: var(--teak-800);
+}
+.dv__img {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.9s var(--ease);
+}
+.dv__img.is-on {
+  opacity: 1;
+}
+.dv__img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.dv__count {
+  position: absolute;
+  left: 14px;
+  bottom: 14px;
+  padding: 8px 12px;
+  background: rgba(18, 11, 6, 0.7);
+  color: var(--sandal-50);
+  font: 600 11px/1 var(--sans);
+  letter-spacing: 0.2em;
+  font-variant-numeric: tabular-nums;
+}
+.dv__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+.dv__item {
+  display: grid;
+  grid-template-columns: 64px 1fr;
+  gap: 4px 16px;
+  width: 100%;
+  padding: 18px 0;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: none;
+  text-align: left;
+  cursor: pointer;
+  color: var(--muted);
+}
+.dv__no {
+  grid-row: span 3;
+  padding-top: 6px;
+  color: var(--brass-600);
+  font: 600 11px/1 var(--sans);
+  letter-spacing: 0.16em;
+}
+.dv__name {
+  font: 500 clamp(1.3rem, 1.8vw, 1.7rem) / 1.1 var(--serif);
+  color: var(--muted);
+}
+.dv__meta,
+.dv__kind {
+  display: none;
+  font-size: 14.5px;
+}
+.dv__kind {
+  color: var(--kumkum);
+  font: 600 10.5px/1.6 var(--sans);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+.dv__item.is-on .dv__name {
+  color: var(--ink);
+}
+.dv__item.is-on .dv__meta,
+.dv__item.is-on .dv__kind {
+  display: block;
+}
+.dv__more {
+  margin-top: 26px;
+}
+@media (max-width: 760px) {
+  .dv {
+    grid-template-columns: 1fr;
+  }
+  .dv__stage {
+    aspect-ratio: 4 / 4.4;
+  }
+  .dv__item {
+    grid-template-columns: 54px 1fr;
+    padding: 14px 0;
+  }
+}
+
+/* ---------- The Studio, short ---------- */
+.trade__min {
+  display: grid;
+  gap: 26px;
+  justify-items: start;
+}
+.trade__points {
+  display: grid;
+  gap: 0;
+  width: min(640px, 100%);
+  margin: 6px 0 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid rgba(230, 201, 142, 0.25);
+}
+.trade__points li {
+  display: flex;
+  gap: 18px;
+  align-items: baseline;
+  padding: 16px 0;
+  border-bottom: 1px solid rgba(230, 201, 142, 0.25);
+  font: 500 clamp(1.25rem, 2vw, 1.6rem) / 1.25 var(--serif);
+  color: var(--sandal-50);
+}
+.trade__points span {
+  font: 500 16px/1 var(--tamil);
+  color: var(--brass-300);
+}
+.trade__note {
+  color: rgba(251, 247, 240, 0.72);
+  font-size: 15px;
+}
+.trade__note a {
+  margin-left: 6px;
+  color: var(--brass-300);
+}
+
+/* ---------- Chettinad / Kerala: an Athangudi tile band between movements ---------- */
+.tiles {
+  height: 34px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='34' height='34' viewBox='0 0 34 34'%3E%3Crect width='34' height='34' fill='%23f1e4cc'/%3E%3Cpath d='M17 2 32 17 17 32 2 17z' fill='%239b3b24'/%3E%3Cpath d='M17 8 26 17 17 26 8 17z' fill='%23d6a54a'/%3E%3Ccircle cx='17' cy='17' r='3.2' fill='%232f4a3a'/%3E%3Cpath d='M0 0h5L0 5zM34 0h-5l5 5zM0 34h5l-5-5zM34 34h-5l5-5z' fill='%232f4a3a'/%3E%3C/svg%3E")
+    0 0 / 34px 34px repeat-x;
+  border-block: 3px solid var(--teak-900);
+}
+
+/* Phones: a shorter hero, clear of the bottom action bar */
+@media (max-width: 760px) {
+  .hero__sub,
+  .hero__call {
+    display: none;
+  }
+  .hero__body {
+    padding-bottom: calc(96px + env(safe-area-inset-bottom));
+  }
+  .hero__cta {
+    margin-top: 26px;
+  }
+  .hero__cta .btn {
+    flex: 1 1 auto;
+  }
+}
+
+/* ---------- Process: its own paper tone between two Athangudi tile bands ---------- */
+.process {
+  background-color: var(--sandal-200);
+}
+.process .step__num {
+  box-shadow: 0 0 0 7px var(--sandal-200);
+}
+.process .step.is-lit .step__num {
+  box-shadow:
+    0 0 0 7px var(--sandal-200),
+    0 0 26px rgba(212, 171, 94, 0.7);
+}
+
+/* ---------- Darshan as a scroll flow: pinned, one project per stretch of scroll ---------- */
+.works--flow {
+  background: #1c2a22;
+  background-image: var(--kolam-dark-svg);
+  background-size: 56px 56px;
+  color: var(--sandal-50);
+}
+.works--flow .label {
+  color: var(--brass-300);
+}
+.works--flow .label .ta {
+  color: #e9c7a2;
+}
+.works--flow .title {
+  color: var(--sandal-50);
+}
+.works--flow .title em {
+  color: var(--brass-300);
+}
+.works--flow .arrow-link {
+  color: var(--brass-300);
+}
+.works--flow .dv__list {
+  border-top-color: rgba(230, 201, 142, 0.25);
+}
+.works--flow .dv__item {
+  border-bottom-color: rgba(230, 201, 142, 0.25);
+}
+.works--flow .dv__name {
+  color: rgba(251, 247, 240, 0.5);
+}
+.works--flow .dv__item.is-on .dv__name {
+  color: var(--sandal-50);
+}
+.works--flow .dv__meta {
+  color: rgba(251, 247, 240, 0.75);
+}
+.works--flow .dv__no {
+  color: var(--brass-300);
+}
+.works--flow .dv__kind {
+  color: #e7a07a;
+}
+.dv-pin.is-pinned {
+  height: 420vh;
+  height: 420svh;
+}
+.dv-pin.is-pinned .dv {
+  position: sticky;
+  top: calc(var(--header-h) + 24px);
+  height: calc(100svh - var(--header-h) - 48px);
+  align-items: center;
+}
+.dv-pin.is-pinned .dv__stage {
+  height: 100%;
+  max-height: none;
+  aspect-ratio: auto;
+}
+.dv {
+  position: relative;
+}
+.dv__img {
+  clip-path: inset(100% 0 0 0);
+  opacity: 1;
+  transition: clip-path 1s var(--ease);
+}
+.dv__img.is-on {
+  z-index: 2;
+  clip-path: inset(0 0 0 0);
+}
+.dv__img.is-past {
+  z-index: 1;
+  clip-path: inset(0 0 0 0);
+}
+.dv__img img {
+  transform: scale(1.06);
+  transition: transform 1.6s var(--ease);
+}
+.dv__img.is-on img {
+  transform: scale(1);
+}
+.dv__count {
+  z-index: 3;
+}
+.dv__rail {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: -18px;
+  width: 1px;
+  background: rgba(230, 201, 142, 0.25);
+}
+.dv__rail i {
+  position: absolute;
+  inset: 0;
+  background: var(--brass-300);
+  transform: scaleY(0);
+  transform-origin: top;
+}
+@media (max-width: 760px) {
+  .dv-pin.is-pinned {
+    height: 360vh;
+    height: 360svh;
+  }
+  .dv-pin.is-pinned .dv {
+    grid-template-rows: minmax(0, 1fr) auto;
+    gap: 14px;
+  }
+  .dv-pin.is-pinned .dv__item {
+    padding: 8px 0;
+  }
+  .dv-pin.is-pinned .dv__meta {
+    display: none !important;
+  }
+  .dv__rail {
+    display: none;
+  }
+}
+@media (min-width: 761px) {
+  .dv-pin.is-pinned .dv {
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  }
+}

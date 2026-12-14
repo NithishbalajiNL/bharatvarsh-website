@@ -145,21 +145,6 @@
     <div class="progress" id="progress" aria-hidden="true"></div>
 
     <!-- ============ Entrance: the temple door opens (first visit per session) ============ -->
-    <div class="door" id="door" aria-hidden="true">
-      <div class="door__leaf door__leaf--l">
-        <span class="door__panel"></span><span class="door__panel"></span>
-      </div>
-      <div class="door__leaf door__leaf--r">
-        <span class="door__panel"></span><span class="door__panel"></span>
-      </div>
-      <div class="door__mark">
-        <svg class="gopuram" viewBox="0 0 40 48"><use href="#i-gopuram" /></svg>
-        <span class="door__name">Bharatvarsh</span>
-        <span class="door__greet" lang="ta">வணக்கம்</span>
-      </div>
-    </div>
-
-    <!-- ============ Header ============ -->
     <header class="header" id="header">
       <div class="wrap header__inner">
         <a class="brand" href="#top" aria-label="Bharatvarsh, back to top">
@@ -174,10 +159,11 @@
         <nav aria-label="Main">
           <ul class="nav">
             <li><a href="#temples">Temples</a></li>
-            <li><a href="#darshan">Darshan</a></li>
+            <li><a href="#carving">Wood &amp; Stone</a></li>
+            <li><a href="#darshan">Work</a></li>
+            <li><a href="#studio">Studio</a></li>
             <li><a href="#tanjore">Tanjore Art</a></li>
-            <li><a href="#process">Process</a></li>
-            <li><a href="#visit">Visit</a></li>
+            <li><a href="#visit">Contact</a></li>
             <li><a class="nav__alt" href="/artifacts/">Artifacts ↗</a></li>
           </ul>
         </nav>
@@ -210,175 +196,142 @@
 
     <main id="main">
       <!-- ============ Hero ============ -->
-      <section class="hero" id="top" aria-label="Introduction">
-        <div class="hero__media">
-          <picture
-            ><source
-              media="(max-width: 760px)"
-              type="image/webp"
-              srcset="
-                /assets/img/hero-m-480.webp 480w,
-                /assets/img/hero-m-640.webp 640w,
-                /assets/img/hero-m-864.webp 864w
-              "
-              sizes="100vw" />
-            <source
-              media="(max-width: 760px)"
-              srcset="
-                /assets/img/hero-m-480.jpg 480w,
-                /assets/img/hero-m-640.jpg 640w,
-                /assets/img/hero-m-864.jpg 864w
-              "
-              sizes="100vw" />
-            <source
-              type="image/webp"
-              srcset="
-                /assets/img/hero-640.webp   640w,
-                /assets/img/hero-960.webp   960w,
-                /assets/img/hero-1440.webp 1440w,
-                /assets/img/hero-1920.webp 1920w
-              "
-              sizes="100vw" />
-            <img
-              src="/assets/img/hero-1440.jpg"
-              srcset="
-                /assets/img/hero-640.jpg   640w,
-                /assets/img/hero-960.jpg   960w,
-                /assets/img/hero-1440.jpg 1440w,
-                /assets/img/hero-1920.jpg 1920w
-              "
-              sizes="100vw"
-              width="1920"
-              height="1080"
-              alt="A home temple with granite pillars, a carved teak mandapam and Om in light"
-              fetchpriority="high"
-              decoding="async"
-          /></picture>
-        </div>
-        <div class="cornice" aria-hidden="true"><span></span></div>
-        <div class="wrap hero__body">
-          <div class="hero__inner">
-            <p class="label label--light" data-intro style="--d: 0s">
-              <span class="ta" lang="ta">ஓம்</span><span class="label__sep"></span>Bespoke Home
-              Temples · Hyderabad
-            </p>
-            <h1 class="hero__title">
-              <span class="line"><span data-intro style="--d: 0.08s">Where the divine</span></span>
-              <span class="line"
-                ><span data-intro style="--d: 0.2s"><em>comes home.</em></span></span
+      <div class="hero-pin">
+        <section class="hero" id="top" aria-label="Introduction">
+          <div class="hero__media">
+            <picture
+              ><source
+                media="(max-width: 760px)"
+                type="image/webp"
+                srcset="
+                  /assets/img/hero-m-480.webp 480w,
+                  /assets/img/hero-m-640.webp 640w,
+                  /assets/img/hero-m-864.webp 864w
+                "
+                sizes="100vw" />
+              <source
+                media="(max-width: 760px)"
+                srcset="
+                  /assets/img/hero-m-480.jpg 480w,
+                  /assets/img/hero-m-640.jpg 640w,
+                  /assets/img/hero-m-864.jpg 864w
+                "
+                sizes="100vw" />
+              <source
+                type="image/webp"
+                srcset="
+                  /assets/img/hero-640.webp   640w,
+                  /assets/img/hero-960.webp   960w,
+                  /assets/img/hero-1440.webp 1440w,
+                  /assets/img/hero-1920.webp 1920w
+                "
+                sizes="100vw" />
+              <img
+                src="/assets/img/hero-1440.jpg"
+                srcset="
+                  /assets/img/hero-640.jpg   640w,
+                  /assets/img/hero-960.jpg   960w,
+                  /assets/img/hero-1440.jpg 1440w,
+                  /assets/img/hero-1920.jpg 1920w
+                "
+                sizes="100vw"
+                width="1920"
+                height="1080"
+                alt="A home temple with granite pillars, a carved teak mandapam and Om in light"
+                fetchpriority="high"
+                decoding="async"
+            /></picture>
+            <div class="build" data-build aria-hidden="true"></div>
+          </div>
+          <div class="cornice" aria-hidden="true"><span></span></div>
+          <div class="wrap hero__body">
+            <div class="hero__inner">
+              <p class="label label--light" data-intro style="--d: 0s">
+                <span class="ta" lang="ta">ஓம்</span><span class="label__sep"></span>Bespoke Home
+                Temples · Hyderabad
+              </p>
+              <h1 class="hero__title">
+                <span class="line"
+                  ><span data-intro style="--d: 0.08s">Temples, detailed</span></span
+                >
+                <span class="line"
+                  ><span data-intro style="--d: 0.2s"><em>to the last carving.</em></span></span
+                >
+              </h1>
+              <p class="hero__sub" data-intro style="--d: 0.38s">
+                Pooja rooms, mandapams and temple doors in teak, granite and brass. Drawn to plan,
+                carved in our Hyderabad workshop and installed by our own team, ready for the first
+                lamp.
+              </p>
+              <div class="hero__cta" data-intro style="--d: 0.5s">
+                <a class="btn btn--gold" href="#visit">Start a project</a>
+                <a
+                  class="btn btn--ghost js-wa"
+                  href="https://wa.me/918919915758"
+                  target="_blank"
+                  rel="noopener"
+                  ><svg class="icon" aria-hidden="true"><use href="#i-wa" /></svg>Chat on
+                  WhatsApp</a
+                >
+              </div>
+              <a class="hero__call" href="tel:+918919915758" data-intro style="--d: 0.62s"
+                ><svg class="icon" aria-hidden="true"><use href="#i-phone" /></svg>or call +91 89199
+                15758</a
               >
-            </h1>
-            <p class="hero__sub" data-intro style="--d: 0.38s">
-              Temples for the home in teak, granite and brass. Designed by architects, carved by
-              master artisans of the South, and installed ready for the first lamp.
-            </p>
-            <div class="hero__cta" data-intro style="--d: 0.5s">
-              <a
-                class="btn btn--wa js-wa"
-                href="https://wa.me/918919915758"
-                target="_blank"
-                rel="noopener"
-                ><svg class="icon" aria-hidden="true"><use href="#i-wa" /></svg>Chat on WhatsApp</a
-              >
-              <button type="button" class="btn btn--ghost js-open-chat">
-                <svg class="icon" aria-hidden="true"><use href="#i-plan" /></svg>Plan your temple
-              </button>
             </div>
-            <a class="hero__call" href="tel:+918919915758" data-intro style="--d: 0.62s"
-              ><svg class="icon" aria-hidden="true"><use href="#i-phone" /></svg>or call +91 89199
-              15758</a
-            >
           </div>
-        </div>
-        <p class="hero__plate" data-intro style="--d: 0.75s">
-          <span>Granite · Teak · Brass</span><strong>A mandapam, lit for morning prayer</strong>
-        </p>
-        <a class="hero__cue" href="#house" aria-label="Scroll to the next section">
-          <svg class="icon" viewBox="0 0 24 28" aria-hidden="true"><use href="#i-bell" /></svg>
-          Enter
-        </a>
-      </section>
-
-      <!-- ============ Marquee ============ -->
-      <div class="marquee" aria-hidden="true">
-        <div class="marquee__track">
-          <div class="marquee__group">
-            <span>Pooja Rooms</span><svg><use href="#i-flower" /></svg><span>Mandapams</span
-            ><svg><use href="#i-flower" /></svg><span>Temple Doors</span
-            ><svg><use href="#i-flower" /></svg><span>Courtyard Sanctums</span
-            ><svg><use href="#i-flower" /></svg><span>Tanjore Art</span
-            ><svg><use href="#i-flower" /></svg><span>Teak</span><svg><use href="#i-flower" /></svg
-            ><span>Granite</span><svg><use href="#i-flower" /></svg><span>Brass</span
-            ><svg><use href="#i-flower" /></svg><span>Gold Leaf</span
-            ><svg><use href="#i-flower" /></svg>
+          <p class="hero__plate" data-intro style="--d: 0.75s">
+            <span>Granite · Teak · Brass</span><strong>A mandapam, lit for morning prayer</strong>
+          </p>
+          <div class="build-ctl" aria-label="Opening animation">
+            <button type="button" class="build-ctl__btn build-ctl__btn--play" data-build-play>
+              <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.5v9l7.5-4.5z" /></svg
+              ><span>Play</span>
+            </button>
+            <button type="button" class="build-ctl__btn" data-build-scroll>
+              <svg viewBox="0 0 12 12" aria-hidden="true">
+                <path d="M6 1.5v8.5M2.5 6.5 6 10l3.5-3.5" /></svg
+              >Scroll
+            </button>
           </div>
-          <div class="marquee__group">
-            <span>Pooja Rooms</span><svg><use href="#i-flower" /></svg><span>Mandapams</span
-            ><svg><use href="#i-flower" /></svg><span>Temple Doors</span
-            ><svg><use href="#i-flower" /></svg><span>Courtyard Sanctums</span
-            ><svg><use href="#i-flower" /></svg><span>Tanjore Art</span
-            ><svg><use href="#i-flower" /></svg><span>Teak</span><svg><use href="#i-flower" /></svg
-            ><span>Granite</span><svg><use href="#i-flower" /></svg><span>Brass</span
-            ><svg><use href="#i-flower" /></svg><span>Gold Leaf</span
-            ><svg><use href="#i-flower" /></svg>
-          </div>
-        </div>
+          <a class="hero__cue" href="#temples" aria-label="Scroll to the next section">
+            <svg class="icon" viewBox="0 0 24 28" aria-hidden="true"><use href="#i-bell" /></svg>
+            Enter
+          </a>
+        </section>
       </div>
 
-      <!-- ============ The House ============ -->
-      <section class="house" id="house" aria-labelledby="house-title">
-        <div class="house__media">
-          <picture
-            ><source
-              type="image/webp"
-              srcset="
-                /assets/img/house-800.webp   800w,
-                /assets/img/house-1280.webp 1280w,
-                /assets/img/house-1920.webp 1920w
-              "
-              sizes="100vw" />
-            <img
-              src="/assets/img/house-1280.jpg"
-              srcset="
-                /assets/img/house-800.jpg   800w,
-                /assets/img/house-1280.jpg 1280w,
-                /assets/img/house-1920.jpg 1920w
-              "
-              sizes="100vw"
-              width="1920"
-              height="1080"
-              alt="A home temple of granite pillars and carved teak, with Ganesha and Om in light"
-              loading="lazy"
-              decoding="async"
-              data-parallax="0.06"
-          /></picture>
-        </div>
-        <div class="wrap">
-          <div class="house__text">
-            <p class="label" data-reveal>
-              <span class="ta" lang="ta">தெய்வீகம்</span><span class="label__sep"></span>The House
-            </p>
-            <h2 class="sr-only" id="house-title">About Bharatvarsh</h2>
-            <p class="quote" data-reveal style="--i: 1">
-              Founded by an architect from Chennai, Bharatvarsh builds temples for the home in teak,
-              granite and brass, <em>to be kept for generations.</em>
-            </p>
-            <p class="house__more" data-reveal style="--i: 2">
-              Every morning, a lamp is lit. We design the place where it is lit: proportioned like
-              the temples of the South, and made for the way your family prays.
-            </p>
-            <p class="house__sign" data-reveal style="--i: 3">
-              <svg class="gopuram" viewBox="0 0 40 48" aria-hidden="true">
-                <use href="#i-gopuram" />
-              </svg>
-              The Studio · Jubilee Hills
-            </p>
-          </div>
-        </div>
-      </section>
-
       <!-- ============ Home temples ============ -->
-      <section class="offer kolam" id="temples" aria-labelledby="temples-title">
+      <section class="offer kolam has-drawing" id="temples" aria-labelledby="temples-title">
+        <figure class="drawing drawing--door" aria-hidden="true" data-reveal>
+          <svg viewBox="0 0 420 560">
+            <path class="draw" pathLength="1" style="--k: 0" d="M40 520V60h340v460" />
+            <path class="draw" pathLength="1" style="--k: 1" d="M60 520V80h300v440" />
+            <path class="draw" pathLength="1" style="--k: 2" d="M60 80q150-70 300 0" />
+            <path class="draw" pathLength="1" style="--k: 3" d="M210 80v440" />
+            <path
+              class="draw"
+              pathLength="1"
+              style="--k: 4"
+              d="M78 110h114v90H78zM228 110h114v90H228zM78 220h114v90H78zM228 220h114v90H228zM78 330h114v90H78zM228 330h114v90H228zM78 440h114v60H78zM228 440h114v60H228z"
+            />
+            <path
+              class="draw"
+              pathLength="1"
+              style="--k: 5"
+              d="M135 155m-6 0a6 6 0 1 0 12 0a6 6 0 1 0-12 0M285 155m-6 0a6 6 0 1 0 12 0a6 6 0 1 0-12 0M135 265m-6 0a6 6 0 1 0 12 0a6 6 0 1 0-12 0M285 265m-6 0a6 6 0 1 0 12 0a6 6 0 1 0-12 0M135 375m-6 0a6 6 0 1 0 12 0a6 6 0 1 0-12 0M285 375m-6 0a6 6 0 1 0 12 0a6 6 0 1 0-12 0"
+            />
+            <path class="draw" pathLength="1" style="--k: 6" d="M20 520h380" />
+            <path
+              class="draw dim"
+              pathLength="1"
+              style="--k: 7"
+              d="M40 545h340M40 537v16M380 537v16M400 60v460M392 60h16M392 520h16"
+            />
+            <text x="210" y="558" text-anchor="middle">1200</text>
+            <text x="40" y="36">ELEVATION · TEMPLE DOOR</text>
+          </svg>
+        </figure>
         <div class="wrap">
           <header class="head head--split">
             <p class="label" data-reveal>
@@ -392,591 +345,403 @@
               designed around your space, your deity and the rituals of your day.
             </p>
           </header>
-          <div class="offer__grid" data-stagger>
-            <a
-              class="card js-wa"
-              data-reveal
-              data-msg="Namaste. I would like to discuss a pooja room with Bharatvarsh."
-              href="https://wa.me/918919915758"
-              target="_blank"
-              rel="noopener"
-            >
-              <div class="niche">
-                <div class="arch">
-                  <picture
-                    ><source
-                      type="image/webp"
-                      srcset="
-                        /assets/img/pooja-arch-420.webp 420w,
-                        /assets/img/pooja-arch-576.webp 576w
-                      "
-                      sizes="(max-width: 1080px) 70vw, 20vw" />
-                    <img
-                      src="/assets/img/pooja-arch-576.jpg"
-                      srcset="
-                        /assets/img/pooja-arch-420.jpg 420w,
-                        /assets/img/pooja-arch-576.jpg 576w
-                      "
-                      sizes="(max-width: 1080px) 70vw, 20vw"
-                      width="576"
-                      height="720"
-                      alt="Pooja room under a carved teak arch, with Tanjore paintings"
-                      loading="lazy"
-                      decoding="async"
-                  /></picture>
-                </div>
-              </div>
-              <span class="card__num" lang="ta">௧</span>
-              <h3>Pooja Rooms</h3>
-              <p>Complete sanctums: ceilings, pillars, lighting and altar.</p>
-              <span class="card__go"
-                >Enquire <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg
-              ></span>
-            </a>
-            <a
-              class="card js-wa"
-              data-reveal
-              data-msg="Namaste. I would like to discuss a mandapam with Bharatvarsh."
-              href="https://wa.me/918919915758"
-              target="_blank"
-              rel="noopener"
-            >
-              <div class="niche">
-                <div class="arch">
-                  <picture
-                    ><source
-                      type="image/webp"
-                      srcset="
-                        /assets/img/pavilion-420.webp 420w,
-                        /assets/img/pavilion-576.webp 576w
-                      "
-                      sizes="(max-width: 1080px) 70vw, 20vw" />
-                    <img
-                      src="/assets/img/pavilion-576.jpg"
-                      srcset="/assets/img/pavilion-420.jpg 420w, /assets/img/pavilion-576.jpg 576w"
-                      sizes="(max-width: 1080px) 70vw, 20vw"
-                      width="576"
-                      height="720"
-                      alt="A teak mandapam pavilion above still water"
-                      loading="lazy"
-                      decoding="async"
-                  /></picture>
-                </div>
-              </div>
-              <span class="card__num" lang="ta">௨</span>
-              <h3>Mandapams</h3>
-              <p>Freestanding and wall temples in carved teak.</p>
-              <span class="card__go"
-                >Enquire <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg
-              ></span>
-            </a>
-            <a
-              class="card js-wa"
-              data-reveal
-              data-msg="Namaste. I would like to discuss a courtyard temple with Bharatvarsh."
-              href="https://wa.me/918919915758"
-              target="_blank"
-              rel="noopener"
-            >
-              <div class="niche">
-                <div class="arch">
-                  <picture
-                    ><source
-                      type="image/webp"
-                      srcset="
-                        /assets/img/courtyard-teak-420.webp 420w,
-                        /assets/img/courtyard-teak-576.webp 576w
-                      "
-                      sizes="(max-width: 1080px) 70vw, 20vw" />
-                    <img
-                      src="/assets/img/courtyard-teak-576.jpg"
-                      srcset="
-                        /assets/img/courtyard-teak-420.jpg 420w,
-                        /assets/img/courtyard-teak-576.jpg 576w
-                      "
-                      sizes="(max-width: 1080px) 70vw, 20vw"
-                      width="576"
-                      height="720"
-                      alt="A courtyard sanctum with carved teak pillars and a hanging lamp"
-                      loading="lazy"
-                      decoding="async"
-                  /></picture>
-                </div>
-              </div>
-              <span class="card__num" lang="ta">௩</span>
-              <h3>Courtyard Sanctums</h3>
-              <p>Open-to-sky temples with pillars, water and light.</p>
-              <span class="card__go"
-                >Enquire <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg
-              ></span>
-            </a>
-            <a
-              class="card js-wa"
-              data-reveal
-              data-msg="Namaste. I would like to discuss a temple door with Bharatvarsh."
-              href="https://wa.me/918919915758"
-              target="_blank"
-              rel="noopener"
-            >
-              <div class="niche">
-                <div class="arch">
-                  <picture
-                    ><source
-                      type="image/webp"
-                      srcset="
-                        /assets/img/door-granite-420.webp 420w,
-                        /assets/img/door-granite-576.webp 576w
-                      "
-                      sizes="(max-width: 1080px) 70vw, 20vw" />
-                    <img
-                      src="/assets/img/door-granite-576.jpg"
-                      srcset="
-                        /assets/img/door-granite-420.jpg 420w,
-                        /assets/img/door-granite-576.jpg 576w
-                      "
-                      sizes="(max-width: 1080px) 70vw, 20vw"
-                      width="576"
-                      height="720"
-                      alt="A granite temple doorway framing a studded teak door"
-                      loading="lazy"
-                      decoding="async"
-                  /></picture>
-                </div>
-              </div>
-              <span class="card__num" lang="ta">௪</span>
-              <h3>Temple Doors</h3>
-              <p>Carved teak entrances with brass, the way Chettinad homes open.</p>
-              <span class="card__go"
-                >Enquire <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg
-              ></span>
-            </a>
-            <a
-              class="card js-wa"
-              data-reveal
-              data-msg="Namaste. I would like to discuss a compact mandir for my home."
-              href="https://wa.me/918919915758"
-              target="_blank"
-              rel="noopener"
-            >
-              <div class="niche">
-                <div class="arch">
-                  <picture
-                    ><source
-                      type="image/webp"
-                      srcset="
-                        /assets/img/mandir-corner-420.webp 420w,
-                        /assets/img/mandir-corner-576.webp 576w
-                      "
-                      sizes="(max-width: 1080px) 70vw, 20vw" />
-                    <img
-                      src="/assets/img/mandir-corner-576.jpg"
-                      srcset="
-                        /assets/img/mandir-corner-420.jpg 420w,
-                        /assets/img/mandir-corner-576.jpg 576w
-                      "
-                      sizes="(max-width: 1080px) 70vw, 20vw"
-                      width="576"
-                      height="720"
-                      alt="A compact teak mandir in the corner of a home"
-                      loading="lazy"
-                      decoding="async"
-                  /></picture>
-                </div>
-              </div>
-              <span class="card__num" lang="ta">௫</span>
-              <h3>Compact Mandirs</h3>
-              <p>A complete temple for an apartment wall or corner.</p>
-              <span class="card__go"
-                >Enquire <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg
-              ></span>
-            </a>
+          <div class="rail__bar" data-reveal>
+            <span class="rail__count"><span data-rail-pos>01</span> / 05</span>
+            <span class="rail__line" aria-hidden="true"><i data-rail-progress></i></span>
+            <button type="button" class="rail__btn" data-rail-prev aria-label="Previous">
+              Prev
+            </button>
+            <button type="button" class="rail__btn" data-rail-next aria-label="Next">Next</button>
           </div>
-          <p class="swipe-hint" aria-hidden="true">Swipe to see more →</p>
-        </div>
-      </section>
-
-      <!-- ============ Darshan (gallery) ============ -->
-      <section class="works" id="darshan" aria-labelledby="darshan-title">
-        <div class="wrap">
-          <header class="head head--split">
-            <p class="label" data-reveal>
-              <span class="ta" lang="ta">தரிசனம்</span><span class="label__sep"></span>Selected Works
-            </p>
-            <h2 class="title" id="darshan-title" data-reveal style="--i: 1">
-              Darshan, <em>at home.</em>
-            </h2>
-            <div class="head__aside" data-reveal style="--i: 2">
-              <p class="lede">Sanctums, mandapams and doors, dressed for worship.</p>
-              <p style="margin-top: 18px">
-                <a
-                  class="arrow-link"
-                  href="https://www.instagram.com/bharatvarsh.store/"
-                  target="_blank"
-                  rel="noopener"
-                  >More on Instagram
-                  <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg
-                ></a>
-              </p>
+          <div class="rail" data-rail>
+            <div class="offer__grid" data-stagger>
+              <a
+                class="card js-wa"
+                data-reveal
+                data-msg="Namaste. I would like to discuss a pooja room with Bharatvarsh."
+                href="https://wa.me/918919915758"
+                target="_blank"
+                rel="noopener"
+              >
+                <div class="niche">
+                  <div class="arch">
+                    <picture
+                      ><source
+                        type="image/webp"
+                        srcset="
+                          /assets/img/pooja-arch-420.webp 420w,
+                          /assets/img/pooja-arch-576.webp 576w
+                        "
+                        sizes="(max-width: 1080px) 70vw, 20vw" />
+                      <img
+                        src="/assets/img/pooja-arch-576.jpg"
+                        srcset="
+                          /assets/img/pooja-arch-420.jpg 420w,
+                          /assets/img/pooja-arch-576.jpg 576w
+                        "
+                        sizes="(max-width: 1080px) 70vw, 20vw"
+                        width="576"
+                        height="720"
+                        alt="Pooja room under a carved teak arch, with Tanjore paintings"
+                        loading="lazy"
+                        decoding="async"
+                    /></picture>
+                  </div>
+                </div>
+                <span class="card__num" lang="ta">௧</span>
+                <h3>Pooja Rooms</h3>
+                <p>Complete sanctums: ceilings, pillars, lighting and altar.</p>
+                <span class="card__go"
+                  >Enquire <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg
+                ></span>
+              </a>
+              <a
+                class="card js-wa"
+                data-reveal
+                data-msg="Namaste. I would like to discuss a mandapam with Bharatvarsh."
+                href="https://wa.me/918919915758"
+                target="_blank"
+                rel="noopener"
+              >
+                <div class="niche">
+                  <div class="arch">
+                    <picture
+                      ><source
+                        type="image/webp"
+                        srcset="
+                          /assets/img/pavilion-420.webp 420w,
+                          /assets/img/pavilion-576.webp 576w
+                        "
+                        sizes="(max-width: 1080px) 70vw, 20vw" />
+                      <img
+                        src="/assets/img/pavilion-576.jpg"
+                        srcset="
+                          /assets/img/pavilion-420.jpg 420w,
+                          /assets/img/pavilion-576.jpg 576w
+                        "
+                        sizes="(max-width: 1080px) 70vw, 20vw"
+                        width="576"
+                        height="720"
+                        alt="A teak mandapam pavilion above still water"
+                        loading="lazy"
+                        decoding="async"
+                    /></picture>
+                  </div>
+                </div>
+                <span class="card__num" lang="ta">௨</span>
+                <h3>Mandapams</h3>
+                <p>Freestanding and wall temples in carved teak.</p>
+                <span class="card__go"
+                  >Enquire <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg
+                ></span>
+              </a>
+              <a
+                class="card js-wa"
+                data-reveal
+                data-msg="Namaste. I would like to discuss a courtyard temple with Bharatvarsh."
+                href="https://wa.me/918919915758"
+                target="_blank"
+                rel="noopener"
+              >
+                <div class="niche">
+                  <div class="arch">
+                    <picture
+                      ><source
+                        type="image/webp"
+                        srcset="
+                          /assets/img/courtyard-teak-420.webp 420w,
+                          /assets/img/courtyard-teak-576.webp 576w
+                        "
+                        sizes="(max-width: 1080px) 70vw, 20vw" />
+                      <img
+                        src="/assets/img/courtyard-teak-576.jpg"
+                        srcset="
+                          /assets/img/courtyard-teak-420.jpg 420w,
+                          /assets/img/courtyard-teak-576.jpg 576w
+                        "
+                        sizes="(max-width: 1080px) 70vw, 20vw"
+                        width="576"
+                        height="720"
+                        alt="A courtyard sanctum with carved teak pillars and a hanging lamp"
+                        loading="lazy"
+                        decoding="async"
+                    /></picture>
+                  </div>
+                </div>
+                <span class="card__num" lang="ta">௩</span>
+                <h3>Courtyard Sanctums</h3>
+                <p>Open-to-sky temples with pillars, water and light.</p>
+                <span class="card__go"
+                  >Enquire <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg
+                ></span>
+              </a>
+              <a
+                class="card js-wa"
+                data-reveal
+                data-msg="Namaste. I would like to discuss a temple door with Bharatvarsh."
+                href="https://wa.me/918919915758"
+                target="_blank"
+                rel="noopener"
+              >
+                <div class="niche">
+                  <div class="arch">
+                    <picture
+                      ><source
+                        type="image/webp"
+                        srcset="
+                          /assets/img/door-granite-420.webp 420w,
+                          /assets/img/door-granite-576.webp 576w
+                        "
+                        sizes="(max-width: 1080px) 70vw, 20vw" />
+                      <img
+                        src="/assets/img/door-granite-576.jpg"
+                        srcset="
+                          /assets/img/door-granite-420.jpg 420w,
+                          /assets/img/door-granite-576.jpg 576w
+                        "
+                        sizes="(max-width: 1080px) 70vw, 20vw"
+                        width="576"
+                        height="720"
+                        alt="A granite temple doorway framing a studded teak door"
+                        loading="lazy"
+                        decoding="async"
+                    /></picture>
+                  </div>
+                </div>
+                <span class="card__num" lang="ta">௪</span>
+                <h3>Temple Doors</h3>
+                <p>Carved teak entrances with brass, the way Chettinad homes open.</p>
+                <span class="card__go"
+                  >Enquire <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg
+                ></span>
+              </a>
+              <a
+                class="card js-wa"
+                data-reveal
+                data-msg="Namaste. I would like to discuss a compact mandir for my home."
+                href="https://wa.me/918919915758"
+                target="_blank"
+                rel="noopener"
+              >
+                <div class="niche">
+                  <div class="arch">
+                    <picture
+                      ><source
+                        type="image/webp"
+                        srcset="
+                          /assets/img/mandir-corner-420.webp 420w,
+                          /assets/img/mandir-corner-576.webp 576w
+                        "
+                        sizes="(max-width: 1080px) 70vw, 20vw" />
+                      <img
+                        src="/assets/img/mandir-corner-576.jpg"
+                        srcset="
+                          /assets/img/mandir-corner-420.jpg 420w,
+                          /assets/img/mandir-corner-576.jpg 576w
+                        "
+                        sizes="(max-width: 1080px) 70vw, 20vw"
+                        width="576"
+                        height="720"
+                        alt="A compact teak mandir in the corner of a home"
+                        loading="lazy"
+                        decoding="async"
+                    /></picture>
+                  </div>
+                </div>
+                <span class="card__num" lang="ta">௫</span>
+                <h3>Compact Mandirs</h3>
+                <p>A complete temple for an apartment wall or corner.</p>
+                <span class="card__go"
+                  >Enquire <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg
+                ></span>
+              </a>
             </div>
-          </header>
-
-          <div class="gallery" data-gallery data-stagger>
-            <button
-              type="button"
-              class="gallery__item gallery__item--feature"
-              data-reveal
-              data-full="/assets/img/mandir-glass-864.webp"
-              data-caption="A teak mandir with a glass sanctum, dressed in jasmine and marigold"
-            >
-              <picture
-                ><source
-                  type="image/webp"
-                  srcset="
-                    /assets/img/mandir-glass-420.webp 420w,
-                    /assets/img/mandir-glass-600.webp 600w,
-                    /assets/img/mandir-glass-864.webp 864w
-                  "
-                  sizes="(max-width: 760px) 100vw, 50vw" />
-                <img
-                  src="/assets/img/mandir-glass-600.jpg"
-                  srcset="
-                    /assets/img/mandir-glass-420.jpg 420w,
-                    /assets/img/mandir-glass-600.jpg 600w,
-                    /assets/img/mandir-glass-864.jpg 864w
-                  "
-                  sizes="(max-width: 760px) 100vw, 50vw"
-                  width="864"
-                  height="1080"
-                  alt="A teak mandir with a glass sanctum, dressed in jasmine and marigold"
-                  loading="lazy"
-                  decoding="async"
-              /></picture>
-              <span class="gallery__cap">Teak mandir, glass sanctum</span>
-            </button>
-            <button
-              type="button"
-              class="gallery__item"
-              data-reveal
-              data-full="/assets/img/shrine-onyx-500.webp"
-              data-caption="A tiered teak shrine against backlit onyx"
-            >
-              <picture
-                ><source
-                  type="image/webp"
-                  srcset="/assets/img/shrine-onyx-500.webp 500w"
-                  sizes="(max-width: 760px) 50vw, 25vw" />
-                <img
-                  src="/assets/img/shrine-onyx-500.jpg"
-                  srcset="/assets/img/shrine-onyx-500.jpg 500w"
-                  sizes="(max-width: 760px) 50vw, 25vw"
-                  width="500"
-                  height="500"
-                  alt="A tiered teak shrine against backlit onyx"
-                  loading="lazy"
-                  decoding="async"
-              /></picture>
-              <span class="gallery__cap">Shrine in backlit onyx</span>
-            </button>
-            <button
-              type="button"
-              class="gallery__item"
-              data-reveal
-              data-full="/assets/img/devi-sanctum-500.webp"
-              data-caption="A Devi sanctum beneath a carved teak ceiling"
-            >
-              <picture
-                ><source
-                  type="image/webp"
-                  srcset="/assets/img/devi-sanctum-500.webp 500w"
-                  sizes="(max-width: 760px) 50vw, 25vw" />
-                <img
-                  src="/assets/img/devi-sanctum-500.jpg"
-                  srcset="/assets/img/devi-sanctum-500.jpg 500w"
-                  sizes="(max-width: 760px) 50vw, 25vw"
-                  width="500"
-                  height="500"
-                  alt="A Devi sanctum beneath a carved teak ceiling"
-                  loading="lazy"
-                  decoding="async"
-              /></picture>
-              <span class="gallery__cap">Devi sanctum</span>
-            </button>
-            <button
-              type="button"
-              class="gallery__item"
-              data-reveal
-              data-full="/assets/img/ceiling-garland-864.webp"
-              data-caption="A carved lotus ceiling under festival garlands"
-            >
-              <picture
-                ><source
-                  type="image/webp"
-                  srcset="
-                    /assets/img/ceiling-garland-420.webp 420w,
-                    /assets/img/ceiling-garland-600.webp 600w,
-                    /assets/img/ceiling-garland-864.webp 864w
-                  "
-                  sizes="(max-width: 760px) 50vw, 25vw" />
-                <img
-                  src="/assets/img/ceiling-garland-600.jpg"
-                  srcset="
-                    /assets/img/ceiling-garland-420.jpg 420w,
-                    /assets/img/ceiling-garland-600.jpg 600w,
-                    /assets/img/ceiling-garland-864.jpg 864w
-                  "
-                  sizes="(max-width: 760px) 50vw, 25vw"
-                  width="864"
-                  height="1080"
-                  alt="A carved lotus ceiling under festival garlands"
-                  loading="lazy"
-                  decoding="async"
-              /></picture>
-              <span class="gallery__cap">Lotus ceiling</span>
-            </button>
-            <button
-              type="button"
-              class="gallery__item"
-              data-reveal
-              data-full="/assets/img/courtyard-marble-576.webp"
-              data-caption="A white marble courtyard temple with a lotus pond"
-            >
-              <picture
-                ><source
-                  type="image/webp"
-                  srcset="
-                    /assets/img/courtyard-marble-420.webp 420w,
-                    /assets/img/courtyard-marble-576.webp 576w
-                  "
-                  sizes="(max-width: 760px) 50vw, 25vw" />
-                <img
-                  src="/assets/img/courtyard-marble-576.jpg"
-                  srcset="
-                    /assets/img/courtyard-marble-420.jpg 420w,
-                    /assets/img/courtyard-marble-576.jpg 576w
-                  "
-                  sizes="(max-width: 760px) 50vw, 25vw"
-                  width="576"
-                  height="720"
-                  alt="A white marble courtyard temple with a lotus pond"
-                  loading="lazy"
-                  decoding="async"
-              /></picture>
-              <span class="gallery__cap">Marble courtyard temple</span>
-            </button>
-            <button
-              type="button"
-              class="gallery__item"
-              data-reveal
-              data-full="/assets/img/wall-temple-500.webp"
-              data-caption="A wall temple with gold-leaf panels"
-            >
-              <picture
-                ><source
-                  type="image/webp"
-                  srcset="/assets/img/wall-temple-500.webp 500w"
-                  sizes="(max-width: 760px) 50vw, 25vw" />
-                <img
-                  src="/assets/img/wall-temple-500.jpg"
-                  srcset="/assets/img/wall-temple-500.jpg 500w"
-                  sizes="(max-width: 760px) 50vw, 25vw"
-                  width="500"
-                  height="500"
-                  alt="A wall temple with gold-leaf panels"
-                  loading="lazy"
-                  decoding="async"
-              /></picture>
-              <span class="gallery__cap">Wall temple, gold leaf</span>
-            </button>
-            <button
-              type="button"
-              class="gallery__item"
-              data-reveal
-              data-full="/assets/img/enclosure-teak-500.webp"
-              data-caption="A dark teak pooja enclosure for an apartment"
-            >
-              <picture
-                ><source
-                  type="image/webp"
-                  srcset="/assets/img/enclosure-teak-500.webp 500w"
-                  sizes="(max-width: 760px) 50vw, 25vw" />
-                <img
-                  src="/assets/img/enclosure-teak-500.jpg"
-                  srcset="/assets/img/enclosure-teak-500.jpg 500w"
-                  sizes="(max-width: 760px) 50vw, 25vw"
-                  width="500"
-                  height="500"
-                  alt="A dark teak pooja enclosure for an apartment"
-                  loading="lazy"
-                  decoding="async"
-              /></picture>
-              <span class="gallery__cap">Apartment pooja room</span>
-            </button>
-            <button
-              type="button"
-              class="gallery__item"
-              data-reveal
-              data-full="/assets/img/mandir-garland-500.webp"
-              data-caption="A teak mandir with jaali screens and garlands"
-            >
-              <picture
-                ><source
-                  type="image/webp"
-                  srcset="/assets/img/mandir-garland-500.webp 500w"
-                  sizes="(max-width: 760px) 50vw, 25vw" />
-                <img
-                  src="/assets/img/mandir-garland-500.jpg"
-                  srcset="/assets/img/mandir-garland-500.jpg 500w"
-                  sizes="(max-width: 760px) 50vw, 25vw"
-                  width="500"
-                  height="500"
-                  alt="A teak mandir with jaali screens and garlands"
-                  loading="lazy"
-                  decoding="async"
-              /></picture>
-              <span class="gallery__cap">Mandir with jaali</span>
-            </button>
-            <button
-              type="button"
-              class="gallery__item"
-              data-reveal
-              data-full="/assets/img/mandap-free-500.webp"
-              data-caption="A freestanding teak mandapam in a double-height hall"
-            >
-              <picture
-                ><source
-                  type="image/webp"
-                  srcset="/assets/img/mandap-free-500.webp 500w"
-                  sizes="(max-width: 760px) 50vw, 25vw" />
-                <img
-                  src="/assets/img/mandap-free-500.jpg"
-                  srcset="/assets/img/mandap-free-500.jpg 500w"
-                  sizes="(max-width: 760px) 50vw, 25vw"
-                  width="500"
-                  height="500"
-                  alt="A freestanding teak mandapam in a double-height hall"
-                  loading="lazy"
-                  decoding="async"
-              /></picture>
-              <span class="gallery__cap">Freestanding mandapam</span>
-            </button>
-            <button
-              type="button"
-              class="gallery__item is-extra"
-              hidden
-              data-full="/assets/img/crown-brass-864.webp"
-              data-caption="Brass chakra, namam and sangu on a carved teak crown"
-            >
-              <picture
-                ><source
-                  type="image/webp"
-                  srcset="
-                    /assets/img/crown-brass-420.webp 420w,
-                    /assets/img/crown-brass-600.webp 600w,
-                    /assets/img/crown-brass-864.webp 864w
-                  "
-                  sizes="(max-width: 760px) 50vw, 25vw" />
-                <img
-                  src="/assets/img/crown-brass-600.jpg"
-                  srcset="
-                    /assets/img/crown-brass-420.jpg 420w,
-                    /assets/img/crown-brass-600.jpg 600w,
-                    /assets/img/crown-brass-864.jpg 864w
-                  "
-                  sizes="(max-width: 760px) 50vw, 25vw"
-                  width="864"
-                  height="1080"
-                  alt="Brass chakra, namam and sangu on a carved teak crown"
-                  loading="lazy"
-                  decoding="async"
-              /></picture>
-              <span class="gallery__cap">Brass on teak</span>
-            </button>
-            <button
-              type="button"
-              class="gallery__item is-extra"
-              hidden
-              data-full="/assets/img/mandir-ratha-500.webp"
-              data-caption="A compact teak mandir with chariot-wheel carving"
-            >
-              <picture
-                ><source
-                  type="image/webp"
-                  srcset="/assets/img/mandir-ratha-500.webp 500w"
-                  sizes="(max-width: 760px) 50vw, 25vw" />
-                <img
-                  src="/assets/img/mandir-ratha-500.jpg"
-                  srcset="/assets/img/mandir-ratha-500.jpg 500w"
-                  sizes="(max-width: 760px) 50vw, 25vw"
-                  width="500"
-                  height="500"
-                  alt="A compact teak mandir with chariot-wheel carving"
-                  loading="lazy"
-                  decoding="async"
-              /></picture>
-              <span class="gallery__cap">Ratha mandir</span>
-            </button>
-            <button
-              type="button"
-              class="gallery__item is-extra"
-              hidden
-              data-full="/assets/img/mandir-frame-500.webp"
-              data-caption="A teak mandapam with turned pillars and a brass crown"
-            >
-              <picture
-                ><source
-                  type="image/webp"
-                  srcset="/assets/img/mandir-frame-500.webp 500w"
-                  sizes="(max-width: 760px) 50vw, 25vw" />
-                <img
-                  src="/assets/img/mandir-frame-500.jpg"
-                  srcset="/assets/img/mandir-frame-500.jpg 500w"
-                  sizes="(max-width: 760px) 50vw, 25vw"
-                  width="500"
-                  height="500"
-                  alt="A teak mandapam with turned pillars and a brass crown"
-                  loading="lazy"
-                  decoding="async"
-              /></picture>
-              <span class="gallery__cap">Pillared mandapam</span>
-            </button>
-            <button
-              type="button"
-              class="gallery__item is-extra"
-              hidden
-              data-full="/assets/img/door-teak-400.webp"
-              data-caption="A carved teak temple door with brass motifs"
-            >
-              <picture
-                ><source
-                  type="image/webp"
-                  srcset="/assets/img/door-teak-400.webp 400w"
-                  sizes="(max-width: 760px) 50vw, 25vw" />
-                <img
-                  src="/assets/img/door-teak-400.jpg"
-                  srcset="/assets/img/door-teak-400.jpg 400w"
-                  sizes="(max-width: 760px) 50vw, 25vw"
-                  width="400"
-                  height="500"
-                  alt="A carved teak temple door with brass motifs"
-                  loading="lazy"
-                  decoding="async"
-              /></picture>
-              <span class="gallery__cap">Temple door</span>
-            </button>
-          </div>
-          <div class="works__more">
-            <button type="button" class="btn btn--line" id="worksMore">See more works</button>
           </div>
         </div>
       </section>
 
-      <!-- ============ Craft & materials ============ -->
-      <section class="craft kolam" id="craft" aria-labelledby="craft-title">
-        <div class="wrap craft__grid">
-          <div class="craft__stage" data-reveal>
-            <div class="niche">
-              <div class="arch" data-stage>
-                <div class="craft__shot is-active" data-shot="hand">
+      <!-- ============ Process: from first conversation to first lamp ============ -->
+      <!-- ============ Process ============ -->
+      <div class="tiles" aria-hidden="true"></div>
+      <section class="process kolam" id="process" aria-labelledby="process-title">
+        <div class="wrap process__grid">
+          <div class="process__intro">
+            <p class="label" data-reveal>
+              <span class="ta" lang="ta">வழிமுறை</span><span class="label__sep"></span>By
+              Appointment
+            </p>
+            <h2 class="title" id="process-title" data-reveal style="--i: 1">
+              From first conversation <em>to first lamp.</em>
+            </h2>
+            <p class="lede" data-reveal style="--i: 2">
+              A temple takes shape slowly, in four movements. We walk with you through each.
+            </p>
+            <p data-reveal style="--i: 3; margin-top: 8px">
+              <button type="button" class="btn btn--line js-open-chat">
+                <svg class="icon" aria-hidden="true"><use href="#i-plan" /></svg>Plan your temple
+              </button>
+            </p>
+          </div>
+          <ol class="steps" data-steps>
+            <li class="step" data-reveal>
+              <span class="step__num" lang="ta" aria-hidden="true">௧</span>
+              <span class="step__kicker">Step one</span>
+              <h3>Consultation</h3>
+              <p>
+                Privately, at our studio in Jubilee Hills or in your home. We listen for the deity,
+                the rituals and the space.
+              </p>
+            </li>
+            <li class="step" data-reveal>
+              <span class="step__num" lang="ta" aria-hidden="true">௨</span>
+              <span class="step__kicker">Step two</span>
+              <h3>Design</h3>
+              <p>
+                Drawn by our architects, for you alone: elevation, materials and light, refined
+                until it feels right.
+              </p>
+              <figure class="step__media blueprint" data-reveal>
+                <svg
+                  viewBox="0 0 320 300"
+                  role="img"
+                  aria-label="An architect's elevation drawing of a temple mandapam"
+                >
+                  <path class="draw" pathLength="1" style="--k: 0" d="M14 282H306" />
+                  <path
+                    class="draw"
+                    pathLength="1"
+                    style="--k: 1"
+                    d="M62 282v-16h196v16M72 266v-14h176v14"
+                  />
+                  <path
+                    class="draw"
+                    pathLength="1"
+                    style="--k: 2"
+                    d="M92 252V128h20v124M208 252V128h20v124"
+                  />
+                  <path
+                    class="draw"
+                    pathLength="1"
+                    style="--k: 3"
+                    d="M86 128h32v-8H86zM202 128h32v-8h-32zM88 252h28M204 252h28"
+                  />
+                  <path class="draw" pathLength="1" style="--k: 4" d="M78 120h164v-12H78z" />
+                  <path
+                    class="draw"
+                    pathLength="1"
+                    style="--k: 5"
+                    d="M70 108h180l-18-22H88zM96 86h128l-14-18H110zM118 68h84l-10-14h-64z"
+                  />
+                  <path
+                    class="draw"
+                    pathLength="1"
+                    style="--k: 6"
+                    d="M134 54c4-16 14-24 26-24s22 8 26 24M160 30V17M160 16c-4 0-6-3-6-6s3-5 6-7c3 2 6 4 6 7s-2 6-6 6z"
+                  />
+                  <path
+                    class="draw"
+                    pathLength="1"
+                    style="--k: 7"
+                    d="M128 252v-78a32 32 0 0 1 64 0v78"
+                  />
+                  <path
+                    class="draw"
+                    pathLength="1"
+                    style="--k: 8"
+                    d="M146 252h28M150 252c0-9 4-14 10-14s10 5 10 14M160 238v-12M160 226c-3-3-3-7 0-11 3 4 3 8 0 11z"
+                  />
+                  <path
+                    class="draw dim"
+                    pathLength="1"
+                    style="--k: 9"
+                    d="M34 4v278M30 4h8M30 282h8M62 294h196M62 290v8M258 290v8"
+                  />
+                </svg>
+                <figcaption><span>Elevation</span><span>Drawn for one home</span></figcaption>
+              </figure>
+            </li>
+            <li class="step" data-reveal>
+              <span class="step__num" lang="ta" aria-hidden="true">௩</span>
+              <span class="step__kicker">Step three</span>
+              <h3>Craft</h3>
+              <p>
+                Made by master artisans of the South, in teak, granite, brass and gold leaf, with
+                updates from the workshop as it takes form.
+              </p>
+            </li>
+            <li class="step" data-reveal>
+              <span class="step__num" lang="ta" aria-hidden="true">௪</span>
+              <span class="step__kicker">Step four</span>
+              <h3>Pratishtha</h3>
+              <p>Installed in your home, ready for the first lamp.</p>
+              <figure class="step__media step__photo" data-reveal>
+                <picture
+                  ><source
+                    type="image/webp"
+                    srcset="
+                      /assets/img/altar-lamps-420.webp 420w,
+                      /assets/img/altar-lamps-560.webp 560w
+                    "
+                    sizes="(max-width: 760px) 90vw, 440px" />
+                  <img
+                    src="/assets/img/altar-lamps-560.jpg"
+                    srcset="
+                      /assets/img/altar-lamps-420.jpg 420w,
+                      /assets/img/altar-lamps-560.jpg 560w
+                    "
+                    sizes="(max-width: 760px) 90vw, 440px"
+                    width="560"
+                    height="700"
+                    alt="Om in light above Ganesha, with brass lamps ready to be lit"
+                    loading="lazy"
+                    decoding="async"
+                /></picture>
+              </figure>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <div class="tiles" aria-hidden="true"></div>
+
+      <!-- ============ Wood & Stone: pick a material, see it go from drawing to piece ============ -->
+      <section class="carve kolam" id="carving" aria-labelledby="carve-title">
+        <div class="wrap">
+          <div class="ws__head">
+            <div>
+              <p class="label" data-reveal>
+                <span class="ta" lang="ta">மரம் · கல்</span><span class="label__sep"></span>Wood &amp;
+                Stone
+              </p>
+              <h2 class="title" id="carve-title" data-reveal style="--i: 1">
+                Carved <em>by hand.</em>
+              </h2>
+            </div>
+            <div class="ws__tabs" role="tablist" aria-label="Material" data-reveal style="--i: 2">
+              <button
+                type="button"
+                role="tab"
+                id="ws-tab-wood"
+                aria-controls="ws-wood"
+                aria-selected="true"
+              >
+                Teak
+              </button>
+              <button
+                type="button"
+                role="tab"
+                id="ws-tab-stone"
+                aria-controls="ws-stone"
+                aria-selected="false"
+              >
+                Granite
+              </button>
+            </div>
+          </div>
+          <ol class="ws__panel" id="ws-wood" role="tabpanel" aria-labelledby="ws-tab-wood">
+            <li>
+              <figure class="sheet2" data-reveal>
+                <div class="sheet2__photo">
                   <picture
                     ><source
                       type="image/webp"
@@ -984,22 +749,58 @@
                         /assets/img/craft-wood-420.webp 420w,
                         /assets/img/craft-wood-640.webp 640w
                       "
-                      sizes="(max-width: 1080px) 90vw, 540px" />
+                      sizes="(max-width: 1080px) 80vw, 26vw" />
                     <img
-                      src="/assets/img/craft-wood-640.jpg"
+                      src="/assets/img/craft-wood-420.jpg"
                       srcset="
                         /assets/img/craft-wood-420.jpg 420w,
                         /assets/img/craft-wood-640.jpg 640w
                       "
-                      sizes="(max-width: 1080px) 90vw, 540px"
+                      sizes="(max-width: 1080px) 80vw, 26vw"
                       width="640"
                       height="800"
-                      alt="An artisan carving a lotus in wood"
+                      alt="A carver cutting a lotus rosette into a teak block"
                       loading="lazy"
                       decoding="async"
                   /></picture>
                 </div>
-                <div class="craft__shot" data-shot="teak">
+                <svg class="sheet2__lines" viewBox="0 0 300 375" aria-hidden="true">
+                  <path class="draw" pathLength="1" style="--k: 0" d="M40 40h220v290H40z" />
+                  <path class="draw" pathLength="1" style="--k: 1" d="M60 60h180v250H60z" />
+                  <path
+                    class="draw"
+                    pathLength="1"
+                    style="--k: 2"
+                    d="M150 185m-70 0a70 70 0 1 0 140 0a70 70 0 1 0-140 0"
+                  />
+                  <path
+                    class="draw"
+                    pathLength="1"
+                    style="--k: 3"
+                    d="M150 115c18 30 18 50 0 70-18-20-18-40 0-70zM150 255c18-30 18-50 0-70-18 20-18 40 0 70zM80 185c30-18 50-18 70 0-20 18-40 18-70 0zM220 185c-30-18-50-18-70 0 20 18 40 18 70 0z"
+                  />
+                  <path
+                    class="draw"
+                    pathLength="1"
+                    style="--k: 4"
+                    d="M150 185m-14 0a14 14 0 1 0 28 0a14 14 0 1 0-28 0"
+                  />
+                  <path
+                    class="draw dim"
+                    pathLength="1"
+                    style="--k: 5"
+                    d="M40 350h220M40 342v16M260 342v16"
+                  />
+                </svg>
+                <figcaption>
+                  <span>W-01 · Rosette panel</span><span>Drawing to piece</span>
+                </figcaption>
+              </figure>
+              <h3>Drawn full size</h3>
+            </li>
+            <li>
+              <figure class="sheet2" data-reveal>
+                <div class="sheet2__photo">
                   <picture
                     ><source
                       type="image/webp"
@@ -1008,23 +809,110 @@
                         /assets/img/detail-elephant-600.webp 600w,
                         /assets/img/detail-elephant-864.webp 864w
                       "
-                      sizes="(max-width: 1080px) 90vw, 540px" />
+                      sizes="(max-width: 1080px) 80vw, 26vw" />
                     <img
-                      src="/assets/img/detail-elephant-600.jpg"
+                      src="/assets/img/detail-elephant-420.jpg"
                       srcset="
                         /assets/img/detail-elephant-420.jpg 420w,
                         /assets/img/detail-elephant-600.jpg 600w,
                         /assets/img/detail-elephant-864.jpg 864w
                       "
-                      sizes="(max-width: 1080px) 90vw, 540px"
+                      sizes="(max-width: 1080px) 80vw, 26vw"
                       width="864"
                       height="1080"
-                      alt="A teak elephant bracket under festival garlands"
+                      alt="A carved teak elephant bracket on a temple canopy"
                       loading="lazy"
                       decoding="async"
                   /></picture>
                 </div>
-                <div class="craft__shot" data-shot="granite">
+                <svg class="sheet2__lines" viewBox="0 0 300 375" aria-hidden="true">
+                  <path class="draw" pathLength="1" style="--k: 0" d="M70 60h170v40H70z" />
+                  <path class="draw" pathLength="1" style="--k: 1" d="M230 100v200" />
+                  <path
+                    class="draw"
+                    pathLength="1"
+                    style="--k: 2"
+                    d="M230 120c-40 0-80 20-90 60-6 26 10 50 30 52M170 232c-10 20-12 44 4 64 12 14 30 8 30-6"
+                  />
+                  <path
+                    class="draw"
+                    pathLength="1"
+                    style="--k: 3"
+                    d="M196 150m-8 0a8 8 0 1 0 16 0a8 8 0 1 0-16 0"
+                  />
+                  <path
+                    class="draw"
+                    pathLength="1"
+                    style="--k: 4"
+                    d="M150 170c-30 10-50 40-44 70"
+                  />
+                  <path class="draw" pathLength="1" style="--k: 5" d="M70 330h170" />
+                  <path
+                    class="draw dim"
+                    pathLength="1"
+                    style="--k: 6"
+                    d="M260 60v270M252 60h16M252 330h16"
+                  />
+                </svg>
+                <figcaption>
+                  <span>W-02 · Elephant bracket</span><span>Drawing to piece</span>
+                </figcaption>
+              </figure>
+              <h3>Carved by hand</h3>
+            </li>
+            <li>
+              <figure class="sheet2" data-reveal>
+                <div class="sheet2__photo">
+                  <picture
+                    ><source
+                      type="image/webp"
+                      srcset="/assets/img/door-teak-400.webp 400w"
+                      sizes="(max-width: 1080px) 80vw, 26vw" />
+                    <img
+                      src="/assets/img/door-teak-400.jpg"
+                      srcset="/assets/img/door-teak-400.jpg 400w"
+                      sizes="(max-width: 1080px) 80vw, 26vw"
+                      width="400"
+                      height="500"
+                      alt="A carved teak temple door with brass detailing"
+                      loading="lazy"
+                      decoding="async"
+                  /></picture>
+                </div>
+                <svg class="sheet2__lines" viewBox="0 0 300 375" aria-hidden="true">
+                  <path class="draw" pathLength="1" style="--k: 0" d="M40 340V40h220v300" />
+                  <path class="draw" pathLength="1" style="--k: 1" d="M150 40v300" />
+                  <path
+                    class="draw"
+                    pathLength="1"
+                    style="--k: 2"
+                    d="M58 60h76v60H58zM166 60h76v60h-76zM58 140h76v60H58zM166 140h76v60h-76zM58 220h76v60H58zM166 220h76v60h-76z"
+                  />
+                  <path
+                    class="draw"
+                    pathLength="1"
+                    style="--k: 3"
+                    d="M96 90m-5 0a5 5 0 1 0 10 0a5 5 0 1 0-10 0M204 90m-5 0a5 5 0 1 0 10 0a5 5 0 1 0-10 0M96 170m-5 0a5 5 0 1 0 10 0a5 5 0 1 0-10 0M204 170m-5 0a5 5 0 1 0 10 0a5 5 0 1 0-10 0M96 250m-5 0a5 5 0 1 0 10 0a5 5 0 1 0-10 0M204 250m-5 0a5 5 0 1 0 10 0a5 5 0 1 0-10 0"
+                  />
+                  <path class="draw" pathLength="1" style="--k: 4" d="M20 340h260" />
+                  <path
+                    class="draw dim"
+                    pathLength="1"
+                    style="--k: 5"
+                    d="M40 360h220M40 352v16M260 352v16"
+                  />
+                </svg>
+                <figcaption>
+                  <span>W-03 · Temple door</span><span>Drawing to piece</span>
+                </figcaption>
+              </figure>
+              <h3>Joined and finished</h3>
+            </li>
+          </ol>
+          <ol class="ws__panel" id="ws-stone" role="tabpanel" aria-labelledby="ws-tab-stone" hidden>
+            <li>
+              <figure class="sheet2" data-reveal>
+                <div class="sheet2__photo">
                   <picture
                     ><source
                       type="image/webp"
@@ -1032,141 +920,430 @@
                         /assets/img/craft-stone-420.webp 420w,
                         /assets/img/craft-stone-640.webp 640w
                       "
-                      sizes="(max-width: 1080px) 90vw, 540px" />
+                      sizes="(max-width: 1080px) 80vw, 26vw" />
                     <img
-                      src="/assets/img/craft-stone-640.jpg"
+                      src="/assets/img/craft-stone-420.jpg"
                       srcset="
                         /assets/img/craft-stone-420.jpg 420w,
                         /assets/img/craft-stone-640.jpg 640w
                       "
-                      sizes="(max-width: 1080px) 90vw, 540px"
+                      sizes="(max-width: 1080px) 80vw, 26vw"
                       width="640"
                       height="800"
-                      alt="An artisan chiselling a deity in stone"
+                      alt="A sculptor carving a figure in grey stone"
                       loading="lazy"
                       decoding="async"
                   /></picture>
                 </div>
-                <div class="craft__shot" data-shot="brass">
+                <svg class="sheet2__lines" viewBox="0 0 300 375" aria-hidden="true">
+                  <path
+                    class="draw"
+                    pathLength="1"
+                    style="--k: 0"
+                    d="M60 330V110l40-40h150v220l-40 40z"
+                  />
+                  <path
+                    class="draw"
+                    pathLength="1"
+                    style="--k: 1"
+                    d="M60 110h150v220M210 110l40-40"
+                  />
+                  <path
+                    class="draw"
+                    pathLength="1"
+                    style="--k: 2"
+                    d="M100 160c20-20 70-20 80 10 8 26-10 60-40 70-30-4-48-40-40-80z"
+                  />
+                  <path
+                    class="draw"
+                    pathLength="1"
+                    style="--k: 3"
+                    d="M118 186h44M124 210c10 8 26 8 34 0"
+                  />
+                  <path
+                    class="draw dim"
+                    pathLength="1"
+                    style="--k: 4"
+                    d="M60 350h150M60 342v16M210 342v16"
+                  />
+                </svg>
+                <figcaption>
+                  <span>S-01 · Figure in stone</span><span>Drawing to piece</span>
+                </figcaption>
+              </figure>
+              <h3>Marked on the block</h3>
+            </li>
+            <li>
+              <figure class="sheet2" data-reveal>
+                <div class="sheet2__photo">
                   <picture
                     ><source
                       type="image/webp"
                       srcset="
-                        /assets/img/crown-brass-420.webp 420w,
-                        /assets/img/crown-brass-600.webp 600w,
-                        /assets/img/crown-brass-864.webp 864w
+                        /assets/img/mandapam-side-420.webp 420w,
+                        /assets/img/mandapam-side-600.webp 600w,
+                        /assets/img/mandapam-side-864.webp 864w
                       "
-                      sizes="(max-width: 1080px) 90vw, 540px" />
+                      sizes="(max-width: 1080px) 80vw, 26vw" />
                     <img
-                      src="/assets/img/crown-brass-600.jpg"
+                      src="/assets/img/mandapam-side-420.jpg"
                       srcset="
-                        /assets/img/crown-brass-420.jpg 420w,
-                        /assets/img/crown-brass-600.jpg 600w,
-                        /assets/img/crown-brass-864.jpg 864w
+                        /assets/img/mandapam-side-420.jpg 420w,
+                        /assets/img/mandapam-side-600.jpg 600w,
+                        /assets/img/mandapam-side-864.jpg 864w
                       "
-                      sizes="(max-width: 1080px) 90vw, 540px"
+                      sizes="(max-width: 1080px) 80vw, 26vw"
                       width="864"
                       height="1080"
-                      alt="Brass chakra, namam and sangu on a carved teak crown"
+                      alt="Carved granite pillars beside a teak mandapam"
                       loading="lazy"
                       decoding="async"
                   /></picture>
                 </div>
-                <div class="craft__shot" data-shot="gold">
+                <svg class="sheet2__lines" viewBox="0 0 300 375" aria-hidden="true">
+                  <path
+                    class="draw"
+                    pathLength="1"
+                    style="--k: 0"
+                    d="M95 340h110v-20H95zM105 320h90v-14H105z"
+                  />
+                  <path class="draw" pathLength="1" style="--k: 1" d="M118 306V96h64v210" />
+                  <path
+                    class="draw"
+                    pathLength="1"
+                    style="--k: 2"
+                    d="M118 270h64M118 220h64M118 160h64M118 120h64"
+                  />
+                  <path
+                    class="draw"
+                    pathLength="1"
+                    style="--k: 3"
+                    d="M150 245m-18 0a18 18 0 1 0 36 0a18 18 0 1 0-36 0M150 190m-18 0a18 18 0 1 0 36 0a18 18 0 1 0-36 0"
+                  />
+                  <path
+                    class="draw"
+                    pathLength="1"
+                    style="--k: 4"
+                    d="M104 96h92l-8-18h-76zM96 78h108V64H96z"
+                  />
+                  <path
+                    class="draw dim"
+                    pathLength="1"
+                    style="--k: 5"
+                    d="M235 64v276M227 64h16M227 340h16"
+                  />
+                </svg>
+                <figcaption>
+                  <span>S-02 · Granite pillar</span><span>Drawing to piece</span>
+                </figcaption>
+              </figure>
+              <h3>Chiselled pillars</h3>
+            </li>
+            <li>
+              <figure class="sheet2" data-reveal>
+                <div class="sheet2__photo">
                   <picture
                     ><source
                       type="image/webp"
                       srcset="
-                        /assets/img/gold-relief-480.webp 480w,
-                        /assets/img/gold-relief-800.webp 800w
+                        /assets/img/door-granite-420.webp 420w,
+                        /assets/img/door-granite-576.webp 576w
                       "
-                      sizes="(max-width: 1080px) 90vw, 540px" />
+                      sizes="(max-width: 1080px) 80vw, 26vw" />
                     <img
-                      src="/assets/img/gold-relief-800.jpg"
+                      src="/assets/img/door-granite-420.jpg"
                       srcset="
-                        /assets/img/gold-relief-480.jpg 480w,
-                        /assets/img/gold-relief-800.jpg 800w
+                        /assets/img/door-granite-420.jpg 420w,
+                        /assets/img/door-granite-576.jpg 576w
                       "
-                      sizes="(max-width: 1080px) 90vw, 540px"
-                      width="800"
-                      height="800"
-                      alt="Hand-chased gold relief"
+                      sizes="(max-width: 1080px) 80vw, 26vw"
+                      width="576"
+                      height="720"
+                      alt="A carved granite door frame around teak doors"
                       loading="lazy"
                       decoding="async"
                   /></picture>
                 </div>
-              </div>
-            </div>
-            <p class="craft__caption" id="craftCaption" aria-live="polite">
-              By hand, in the old way
-            </p>
-          </div>
-          <div>
+                <svg class="sheet2__lines" viewBox="0 0 300 375" aria-hidden="true">
+                  <path class="draw" pathLength="1" style="--k: 0" d="M40 340V60h220v280" />
+                  <path class="draw" pathLength="1" style="--k: 1" d="M60 340V80h180v260" />
+                  <path class="draw" pathLength="1" style="--k: 2" d="M30 60h240V40H30z" />
+                  <path class="draw" pathLength="1" style="--k: 3" d="M60 80l20 20h140l20-20" />
+                  <path
+                    class="draw"
+                    pathLength="1"
+                    style="--k: 4"
+                    d="M45 120h10M45 180h10M45 240h10M245 120h10M245 180h10M245 240h10"
+                  />
+                  <path
+                    class="draw dim"
+                    pathLength="1"
+                    style="--k: 5"
+                    d="M40 360h220M40 352v16M260 352v16"
+                  />
+                </svg>
+                <figcaption>
+                  <span>S-03 · Granite threshold</span><span>Drawing to piece</span>
+                </figcaption>
+              </figure>
+              <h3>Thresholds that last</h3>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <div class="tiles" aria-hidden="true"></div>
+      <!-- ============ Darshan: selected works, one sheet at a time ============ -->
+      <section class="works works--flow" id="darshan" aria-labelledby="darshan-title">
+        <div class="wrap">
+          <header class="head head--split">
             <p class="label" data-reveal>
-              <span class="ta" lang="ta">கைவினை</span><span class="label__sep"></span>The Craft
+              <span class="ta" lang="ta">தரிசனம்</span><span class="label__sep"></span>Selected Works
             </p>
-            <h2 class="title" id="craft-title" data-reveal style="--i: 1; margin-top: 20px">
-              Made by hand, <em>in the old way.</em>
+            <h2 class="title" id="darshan-title" data-reveal style="--i: 1">
+              Darshan, <em>at home.</em>
             </h2>
-            <p class="lede" data-reveal style="--i: 2; margin-top: 20px">
-              Our artisans carve, chisel and cast the way temple builders of the South always have.
-              Choose a material to see it closer.
-            </p>
-            <ul class="materials" data-stagger>
-              <li
-                class="material"
-                data-reveal
-                data-material="teak"
-                data-caption="Teak, carved by hand"
-              >
-                <button type="button" aria-pressed="false">
-                  <span class="material__ta" lang="ta">தேக்கு</span>
-                  <span class="material__name">Teak</span>
-                  <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
-                  <span class="material__line">Carved by hand, seasoned for years.</span>
-                </button>
-              </li>
-              <li
-                class="material"
-                data-reveal
-                data-material="granite"
-                data-caption="Granite and stone, chiselled"
-              >
-                <button type="button" aria-pressed="false">
-                  <span class="material__ta" lang="ta">கருங்கல்</span>
-                  <span class="material__name">Granite</span>
-                  <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
-                  <span class="material__line">Chiselled the way temples are built.</span>
-                </button>
-              </li>
-              <li
-                class="material"
-                data-reveal
-                data-material="brass"
-                data-caption="Brass, cast and polished"
-              >
-                <button type="button" aria-pressed="false">
-                  <span class="material__ta" lang="ta">பித்தளை</span>
-                  <span class="material__name">Brass</span>
-                  <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
-                  <span class="material__line">Cast, chased and polished.</span>
-                </button>
-              </li>
-              <li
-                class="material"
-                data-reveal
-                data-material="gold"
-                data-caption="Gold, in the Thanjavur tradition"
-              >
-                <button type="button" aria-pressed="false">
-                  <span class="material__ta" lang="ta">தங்கத் தகடு</span>
-                  <span class="material__name">Gold leaf</span>
-                  <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
-                  <span class="material__line">Laid in the Thanjavur tradition.</span>
-                </button>
-              </li>
-            </ul>
+          </header>
+          <div class="dv-pin" data-dv-pin>
+            <div class="dv" data-dv-root>
+              <div class="dv__stage">
+                <div class="dv__img is-on" data-dv-img="0">
+                  <picture
+                    ><source
+                      type="image/webp"
+                      srcset="
+                        /assets/img/mandir-glass-420.webp 420w,
+                        /assets/img/mandir-glass-600.webp 600w,
+                        /assets/img/mandir-glass-864.webp 864w
+                      "
+                      sizes="(max-width: 760px) 92vw, 46vw" />
+                    <img
+                      src="/assets/img/mandir-glass-420.jpg"
+                      srcset="
+                        /assets/img/mandir-glass-420.jpg 420w,
+                        /assets/img/mandir-glass-600.jpg 600w,
+                        /assets/img/mandir-glass-864.jpg 864w
+                      "
+                      sizes="(max-width: 760px) 92vw, 46vw"
+                      width="864"
+                      height="1080"
+                      alt="Glass-walled mandir: Teak frame, fluted glass, carved crown"
+                      loading="lazy"
+                      decoding="async"
+                  /></picture>
+                </div>
+                <div class="dv__img" data-dv-img="1">
+                  <picture
+                    ><source
+                      type="image/webp"
+                      srcset="
+                        /assets/img/courtyard-marble-420.webp 420w,
+                        /assets/img/courtyard-marble-576.webp 576w
+                      "
+                      sizes="(max-width: 760px) 92vw, 46vw" />
+                    <img
+                      src="/assets/img/courtyard-marble-420.jpg"
+                      srcset="
+                        /assets/img/courtyard-marble-420.jpg 420w,
+                        /assets/img/courtyard-marble-576.jpg 576w
+                      "
+                      sizes="(max-width: 760px) 92vw, 46vw"
+                      width="576"
+                      height="720"
+                      alt="Courtyard shrine: White marble, jaali screens, lotus pond"
+                      loading="lazy"
+                      decoding="async"
+                  /></picture>
+                </div>
+                <div class="dv__img" data-dv-img="2">
+                  <picture
+                    ><source
+                      type="image/webp"
+                      srcset="/assets/img/mandap-free-500.webp 500w"
+                      sizes="(max-width: 760px) 92vw, 46vw" />
+                    <img
+                      src="/assets/img/mandap-free-500.jpg"
+                      srcset="/assets/img/mandap-free-500.jpg 500w"
+                      sizes="(max-width: 760px) 92vw, 46vw"
+                      width="500"
+                      height="500"
+                      alt="Freestanding mandapam: Turned teak posts, carved vimana"
+                      loading="lazy"
+                      decoding="async"
+                  /></picture>
+                </div>
+                <div class="dv__img" data-dv-img="3">
+                  <picture
+                    ><source
+                      type="image/webp"
+                      srcset="/assets/img/devi-sanctum-500.webp 500w"
+                      sizes="(max-width: 760px) 92vw, 46vw" />
+                    <img
+                      src="/assets/img/devi-sanctum-500.jpg"
+                      srcset="/assets/img/devi-sanctum-500.jpg 500w"
+                      sizes="(max-width: 760px) 92vw, 46vw"
+                      width="500"
+                      height="500"
+                      alt="Devi sanctum: Carved teak ceiling, brass lamps"
+                      loading="lazy"
+                      decoding="async"
+                  /></picture>
+                </div>
+                <div class="dv__img" data-dv-img="4">
+                  <picture
+                    ><source
+                      type="image/webp"
+                      srcset="/assets/img/shrine-onyx-500.webp 500w"
+                      sizes="(max-width: 760px) 92vw, 46vw" />
+                    <img
+                      src="/assets/img/shrine-onyx-500.jpg"
+                      srcset="/assets/img/shrine-onyx-500.jpg 500w"
+                      sizes="(max-width: 760px) 92vw, 46vw"
+                      width="500"
+                      height="500"
+                      alt="Tiered shrine: Teak gopuram against backlit onyx"
+                      loading="lazy"
+                      decoding="async"
+                  /></picture>
+                </div>
+                <div class="dv__img" data-dv-img="5">
+                  <picture
+                    ><source
+                      type="image/webp"
+                      srcset="/assets/img/wall-temple-500.webp 500w"
+                      sizes="(max-width: 760px) 92vw, 46vw" />
+                    <img
+                      src="/assets/img/wall-temple-500.jpg"
+                      srcset="/assets/img/wall-temple-500.jpg 500w"
+                      sizes="(max-width: 760px) 92vw, 46vw"
+                      width="500"
+                      height="500"
+                      alt="Wall temple: Gold-leaf panels over teak drawers"
+                      loading="lazy"
+                      decoding="async"
+                  /></picture>
+                </div>
+                <span class="dv__count"><span data-dv-pos>01</span> / 06</span>
+              </div>
+              <ol class="dv__list">
+                <li>
+                  <button type="button" class="dv__item is-on" data-dv="0" aria-pressed="true">
+                    <span class="dv__no">BV-01</span>
+                    <span class="dv__name">Glass-walled mandir</span>
+                    <span class="dv__meta">Teak frame, fluted glass, carved crown</span>
+                    <span class="dv__kind">Room within a room</span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="dv__item" data-dv="1" aria-pressed="false">
+                    <span class="dv__no">BV-02</span>
+                    <span class="dv__name">Courtyard shrine</span>
+                    <span class="dv__meta">White marble, jaali screens, lotus pond</span>
+                    <span class="dv__kind">Open to the sky</span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="dv__item" data-dv="2" aria-pressed="false">
+                    <span class="dv__no">BV-03</span>
+                    <span class="dv__name">Freestanding mandapam</span>
+                    <span class="dv__meta">Turned teak posts, carved vimana</span>
+                    <span class="dv__kind">Kerala roof</span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="dv__item" data-dv="3" aria-pressed="false">
+                    <span class="dv__no">BV-04</span>
+                    <span class="dv__name">Devi sanctum</span>
+                    <span class="dv__meta">Carved teak ceiling, brass lamps</span>
+                    <span class="dv__kind">Chettinad ceiling</span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="dv__item" data-dv="4" aria-pressed="false">
+                    <span class="dv__no">BV-05</span>
+                    <span class="dv__name">Tiered shrine</span>
+                    <span class="dv__meta">Teak gopuram against backlit onyx</span>
+                    <span class="dv__kind">Wall shrine</span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="dv__item" data-dv="5" aria-pressed="false">
+                    <span class="dv__no">BV-06</span>
+                    <span class="dv__name">Wall temple</span>
+                    <span class="dv__meta">Gold-leaf panels over teak drawers</span>
+                    <span class="dv__kind">Apartment wall</span>
+                  </button>
+                </li>
+              </ol>
+              <span class="dv__rail" aria-hidden="true"><i data-dv-bar></i></span>
+            </div>
           </div>
+          <p class="dv__more" data-reveal>
+            <a
+              class="arrow-link"
+              href="https://www.instagram.com/bharatvarsh.store/"
+              target="_blank"
+              rel="noopener"
+              >More on Instagram <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg
+            ></a>
+          </p>
+        </div>
+      </section>
+
+      <div class="tiles" aria-hidden="true"></div>
+      <!-- ============ The Studio ============ -->
+      <section class="trade kolam-dark has-drawing" id="studio" aria-labelledby="trade-title">
+        <figure class="drawing drawing--plan" aria-hidden="true" data-reveal>
+          <svg viewBox="0 0 640 520">
+            <path class="draw" pathLength="1" style="--k: 0" d="M80 70h480v380H80z" />
+            <path class="draw" pathLength="1" style="--k: 1" d="M100 90h440v340H100z" />
+            <path
+              class="draw"
+              pathLength="1"
+              style="--k: 2"
+              d="M110 100h56v56h-56zM474 100h56v56h-56zM110 364h56v56h-56zM474 364h56v56h-56z"
+            />
+            <path
+              class="draw"
+              pathLength="1"
+              style="--k: 3"
+              d="M200 140h240v40H200zM230 180v60h180v-60"
+            />
+            <path class="draw" pathLength="1" style="--k: 4" d="M320 430v-90M290 340h60" />
+            <path
+              class="draw dim"
+              pathLength="1"
+              style="--k: 5"
+              d="M80 488h480M80 478v20M560 478v20M40 70v380M30 70h20M30 450h20"
+            />
+            <path class="draw dim" pathLength="1" style="--k: 6" d="M320 40v460M50 260h540" />
+            <text x="320" y="512" text-anchor="middle">2400</text>
+            <text x="22" y="264" transform="rotate(-90 22 264)" text-anchor="middle">1900</text>
+            <text x="80" y="54">PLAN · MANDAPAM · 1:20</text>
+          </svg>
+        </figure>
+        <div class="wrap trade__min">
+          <p class="label label--light" data-reveal>
+            <span class="ta" lang="ta">பணிமுறை</span><span class="label__sep"></span>The Studio
+          </p>
+          <h2 class="title title--light" id="trade-title" data-reveal style="--i: 1">
+            Drawn before <em>it is carved.</em>
+          </h2>
+          <ul class="trade__points" data-stagger>
+            <li data-reveal>
+              <span lang="ta" aria-hidden="true">௧</span>Shop drawings, signed off before carving
+            </li>
+            <li data-reveal>
+              <span lang="ta" aria-hidden="true">௨</span>Samples in hand, never a render
+            </li>
+            <li data-reveal>
+              <span lang="ta" aria-hidden="true">௩</span>Installed by our own team
+            </li>
+          </ul>
+          <p class="trade__note" data-reveal>
+            Architects and interior studios work with us on trade terms.
+            <a href="#visit">Share your drawings</a>
+          </p>
         </div>
       </section>
 
@@ -1399,146 +1576,6 @@
         </div>
       </section>
 
-      <!-- ============ Process ============ -->
-      <section class="process kolam" id="process" aria-labelledby="process-title">
-        <div class="wrap process__grid">
-          <div class="process__intro">
-            <p class="label" data-reveal>
-              <span class="ta" lang="ta">வழிமுறை</span><span class="label__sep"></span>By
-              Appointment
-            </p>
-            <h2 class="title" id="process-title" data-reveal style="--i: 1">
-              From first conversation <em>to first lamp.</em>
-            </h2>
-            <p class="lede" data-reveal style="--i: 2">
-              A temple takes shape slowly, in four movements. We walk with you through each.
-            </p>
-            <p data-reveal style="--i: 3; margin-top: 8px">
-              <button type="button" class="btn btn--line js-open-chat">
-                <svg class="icon" aria-hidden="true"><use href="#i-plan" /></svg>Plan your temple
-              </button>
-            </p>
-          </div>
-          <ol class="steps" data-steps>
-            <li class="step" data-reveal>
-              <span class="step__num" lang="ta" aria-hidden="true">௧</span>
-              <span class="step__kicker">Step one</span>
-              <h3>Consultation</h3>
-              <p>
-                Privately, at our studio in Jubilee Hills or in your home. We listen for the deity,
-                the rituals and the space.
-              </p>
-            </li>
-            <li class="step" data-reveal>
-              <span class="step__num" lang="ta" aria-hidden="true">௨</span>
-              <span class="step__kicker">Step two</span>
-              <h3>Design</h3>
-              <p>
-                Drawn by our architects, for you alone: elevation, materials and light, refined
-                until it feels right.
-              </p>
-              <figure class="step__media blueprint" data-reveal>
-                <svg
-                  viewBox="0 0 320 300"
-                  role="img"
-                  aria-label="An architect's elevation drawing of a temple mandapam"
-                >
-                  <path class="draw" pathLength="1" style="--k: 0" d="M14 282H306" />
-                  <path
-                    class="draw"
-                    pathLength="1"
-                    style="--k: 1"
-                    d="M62 282v-16h196v16M72 266v-14h176v14"
-                  />
-                  <path
-                    class="draw"
-                    pathLength="1"
-                    style="--k: 2"
-                    d="M92 252V128h20v124M208 252V128h20v124"
-                  />
-                  <path
-                    class="draw"
-                    pathLength="1"
-                    style="--k: 3"
-                    d="M86 128h32v-8H86zM202 128h32v-8h-32zM88 252h28M204 252h28"
-                  />
-                  <path class="draw" pathLength="1" style="--k: 4" d="M78 120h164v-12H78z" />
-                  <path
-                    class="draw"
-                    pathLength="1"
-                    style="--k: 5"
-                    d="M70 108h180l-18-22H88zM96 86h128l-14-18H110zM118 68h84l-10-14h-64z"
-                  />
-                  <path
-                    class="draw"
-                    pathLength="1"
-                    style="--k: 6"
-                    d="M134 54c4-16 14-24 26-24s22 8 26 24M160 30V17M160 16c-4 0-6-3-6-6s3-5 6-7c3 2 6 4 6 7s-2 6-6 6z"
-                  />
-                  <path
-                    class="draw"
-                    pathLength="1"
-                    style="--k: 7"
-                    d="M128 252v-78a32 32 0 0 1 64 0v78"
-                  />
-                  <path
-                    class="draw"
-                    pathLength="1"
-                    style="--k: 8"
-                    d="M146 252h28M150 252c0-9 4-14 10-14s10 5 10 14M160 238v-12M160 226c-3-3-3-7 0-11 3 4 3 8 0 11z"
-                  />
-                  <path
-                    class="draw dim"
-                    pathLength="1"
-                    style="--k: 9"
-                    d="M34 4v278M30 4h8M30 282h8M62 294h196M62 290v8M258 290v8"
-                  />
-                </svg>
-                <figcaption><span>Elevation</span><span>Drawn for one home</span></figcaption>
-              </figure>
-            </li>
-            <li class="step" data-reveal>
-              <span class="step__num" lang="ta" aria-hidden="true">௩</span>
-              <span class="step__kicker">Step three</span>
-              <h3>Craft</h3>
-              <p>
-                Made by master artisans of the South, in teak, granite, brass and gold leaf, with
-                updates from the workshop as it takes form.
-              </p>
-            </li>
-            <li class="step" data-reveal>
-              <span class="step__num" lang="ta" aria-hidden="true">௪</span>
-              <span class="step__kicker">Step four</span>
-              <h3>Pratishtha</h3>
-              <p>Installed in your home, ready for the first lamp.</p>
-              <figure class="step__media step__photo" data-reveal>
-                <picture
-                  ><source
-                    type="image/webp"
-                    srcset="
-                      /assets/img/altar-lamps-420.webp 420w,
-                      /assets/img/altar-lamps-560.webp 560w
-                    "
-                    sizes="(max-width: 760px) 90vw, 440px" />
-                  <img
-                    src="/assets/img/altar-lamps-560.jpg"
-                    srcset="
-                      /assets/img/altar-lamps-420.jpg 420w,
-                      /assets/img/altar-lamps-560.jpg 560w
-                    "
-                    sizes="(max-width: 760px) 90vw, 440px"
-                    width="560"
-                    height="700"
-                    alt="Om in light above Ganesha, with brass lamps ready to be lit"
-                    loading="lazy"
-                    decoding="async"
-                /></picture>
-              </figure>
-            </li>
-          </ol>
-        </div>
-      </section>
-
       <!-- ============ Testimonials: shown only when real client words are added in js/main.js ============ -->
       <section class="voices kolam-dark" id="voices" aria-labelledby="voices-title" hidden>
         <div class="wrap">
@@ -1698,9 +1735,25 @@
           </div>
 
           <div class="callback" data-reveal style="--i: 2">
-            <p class="callback__title">Prefer we call you?</p>
-            <p class="callback__sub">Leave your number and we will call within a working day.</p>
+            <p class="callback__title">Brief us on a project</p>
+            <p class="callback__sub">
+              Leave a number, or send your drawings on WhatsApp, and we will call within a working
+              day.
+            </p>
             <form class="form" id="leadForm" novalidate>
+              <label class="field">
+                <span>I am</span>
+                <select name="role">
+                  <option>A homeowner</option>
+                  <option>An architect</option>
+                  <option>An interior designer</option>
+                  <option>A builder or developer</option>
+                </select>
+              </label>
+              <label class="field"
+                ><span>Studio or firm</span
+                ><input name="firm" type="text" autocomplete="organization"
+              /></label>
               <label class="field"
                 ><span>Name</span><input name="name" type="text" autocomplete="name" required
               /></label>
@@ -1728,7 +1781,7 @@
                 ><span>Message (optional)</span><textarea name="message" rows="2"></textarea>
               </label>
               <p class="form__error" id="formError" role="alert" hidden></p>
-              <button class="btn btn--line" type="submit">Request a callback</button>
+              <button class="btn btn--line" type="submit">Send the brief</button>
             </form>
             <div class="form-done" id="formDone" hidden>
               <p class="callback__title">Thank you.</p>
@@ -1832,10 +1885,11 @@
     <div class="menu" id="menu" hidden>
       <nav class="menu__nav" aria-label="Menu">
         <a href="#temples" style="--i: 0">Home Temples</a>
-        <a href="#darshan" style="--i: 1">Darshan</a>
-        <a href="#craft" style="--i: 2">The Craft</a>
-        <a href="#tanjore" style="--i: 3">Tanjore Art</a>
-        <a href="#process" style="--i: 4">Process</a>
+        <a href="#process" style="--i: 1">Process</a>
+        <a href="#carving" style="--i: 2">Wood &amp; Stone</a>
+        <a href="#darshan" style="--i: 3">Work</a>
+        <a href="#studio" style="--i: 4">The Studio</a>
+        <a href="#tanjore" style="--i: 4">Tanjore Art</a>
         <a href="#visit" style="--i: 5">Visit the Studio</a>
         <a href="/artifacts/" style="--i: 6">Artifacts ↗</a>
       </nav>
@@ -1891,7 +1945,9 @@
       <p class="lightbox__cap"></p>
     </dialog>
 
+    <script src="/js/build.js" defer></script>
     <script src="/js/main.js" defer></script>
+    <script src="/js/rail.js" defer></script>
     <script src="/js/chat.js" defer></script>
   </body>
 </html>

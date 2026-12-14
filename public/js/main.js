@@ -438,7 +438,12 @@
         name: String(d.get('name') || '').trim(),
         phone: String(d.get('phone') || '').trim(),
         city: String(d.get('city') || '').trim(),
-        interest: String(d.get('interest') || ''),
+        interest: [d.get('role'), d.get('firm'), d.get('interest')]
+          .map(function (v) {
+            return String(v || '').trim();
+          })
+          .filter(Boolean)
+          .join(' · '),
         message: String(d.get('message') || '').trim()
       };
 

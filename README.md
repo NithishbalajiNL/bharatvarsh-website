@@ -84,3 +84,32 @@ npm run check        # lint + format check (run before publishing)
    and the visitor can send the brief on WhatsApp.
 3. **Callback form** (Visit section): saved to `data/leads.csv` locally, then WhatsApp opens with
    the details addressed to +91 89199 15758.
+
+## Opening build (hero)
+
+`public/js/build.js` draws the mandapam as a plan, raises it into a 3D model, fills in granite,
+teak and brass, turns the camera to the front and dissolves into the hero photograph. It is plain
+CSS 3D (no library), textured with crops of the photo in `public/assets/build/`, and it ends at the
+same size and place as the mandapam in the photo.
+
+The page opens paused on the drawn plan. **Play** runs the build; **Scroll** (or scrolling) scrubs
+through it while the hero is pinned (`.hero-pin`, 260svh). Visitors who prefer reduced motion get
+the photo only (`public/js/boot.js` adds `html.build-on` otherwise). Add `#build=0.84` to the URL
+to freeze one moment when tuning.
+
+## Page order (December 2026)
+
+Hero (3D build) · Home Temples (rotating cards) · Process · Wood & Stone (Teak / Granite tabs) ·
+Darshan (one project sheet at a time) · The Studio (short) · Tanjore Art · Artifacts · Visit.
+An Athangudi tile band (`.tiles`) marks the move into the Studio; colours stay teak, brass,
+kumkum and red oxide for the Chettinad and Kerala feel.
+
+To retune the build textures after changing the hero photo, run
+`python tools/make_build_textures.py <hero photo>` (see the script for details).
+
+## Other moving parts
+
+- `public/js/rail.js`: the Home Temples cards turn by themselves (01 / 05 counter, Prev / Next);
+  the Wood & Stone tabs; the Darshan viewer, which turns every few seconds while on screen.
+- Section drawings (`.drawing`, `.sheet2`): plan and elevation line drawings that draw themselves
+  as a section arrives. In Wood & Stone each drawing gives way to the photo of the finished piece.
